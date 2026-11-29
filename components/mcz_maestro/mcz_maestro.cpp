@@ -397,10 +397,24 @@ void MczMaestro::send_next_() {
 }
 
 bool MczMaestro::is_protected_command(const std::string &command) {
-  // Commands that change the mainboard's database, drive the components directly,
-  // reset the stove to its factory settings or can cut the serial link
+  // Database cells the MCZ app offers to the user outside its technician menu: eco stop,
+  // system temperatures and hysteresis, recipes. Every other cell (fan, auger and Active
+  // calibration, times, flue gas limits, board inputs and outputs) needs the technician mode.
+  static const uint16_t USER_CELLS[] = {148, 288, 289, 294, 295, 296, 297, 298, 299,
+                                        300, 301, 459, 460, 515, 516, 517};
+  static const char *const DATABASE = "C|WriteBancaDati|";
+  if (command.rfind(DATABASE, 0) == 0) {
+    const int cell = atoi(command.c_str() + strlen(DATABASE));
+    for (uint16_t user : USER_CELLS) {
+      if (cell == user)
+        return false;
+    }
+    return true;
+  }
+  // Commands that drive the components directly, reset the stove to its factory settings,
+  // switch the database or the boot mode, or can cut the serial link
   static const char *const PROTECTED[] = {
-      "C|WriteBancaDati|",   "C|Diagnostica|",      "C|CambioBaudSerial|", "C|WriteCollaudo|",
+      "C|Diagnostica|",      "C|CambioBaudSerial|", "C|WriteCollaudo|",
       "C|WriteParametri|0|", "C|WriteParametri|46|", "C|WriteParametri|55|",
   };
   for (const char *prefix : PROTECTED) {

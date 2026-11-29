@@ -36,6 +36,19 @@ api:
   reboot_timeout: 14d
   encryption:
     key: !secret esphome_encryption_key
+  # Brücke für die Home-Assistant-Integration „MCZ Maestro“ (homeassistant/README.md)
+  homeassistant_services: true
+  actions:
+    - action: mcz_command
+      variables:
+        command: string
+      then:
+        - mcz_maestro.send_command: !lambda 'return command;'
+    - action: mcz_technician
+      variables:
+        state: bool
+      then:
+        - mcz_maestro.technician_mode: !lambda 'return state;'
 
 ota:
   - platform: esphome
@@ -85,6 +98,13 @@ mcz_maestro:
   update_interval: 15s
   time_id: ha_time
   write_guard: 20s
+  technician_timeout: 15min
+  on_frame:
+    - homeassistant.event:
+        event: esphome.mcz_frame
+        data:
+          frame: !lambda 'return frame;'
+          command: !lambda 'return command;'
 
 sensor:
   - platform: wifi_signal
@@ -172,6 +192,7 @@ text_sensor:
     datetime: { name: "Ofen-Uhrzeit" }
     firmware: { name: "Firmware Hauptplatine" }
     valve_3way: { name: "3-Wege-Ventil" }
+    brazier: { name: "Brennschale" }         # Feld 17: sauber / öffnet / schließt / reinigen
     last_alarm: { name: "Letzter Alarm" }
     wifi_remote_version: { name: "Version Cloud-Modul (gemeldet)" }
     wifi_direct_version: { name: "Version Lokal-Modul" }
@@ -213,6 +234,7 @@ switch:
     active_mode: { name: "Active-Modus" }    # 35 / Feld 20
     chronothermostat: { name: "Chronothermostat" }  # 1111 / Feld 25
     sounds: { name: "Töne" }                 # 50 / Feld 49
+    technician_mode: { name: "Techniker-Modus" }  # Brücke: geschützte Befehle, 15 min
 
 select:
   - platform: mcz_maestro
@@ -227,5 +249,6 @@ button:
     refresh: { name: "Aktualisieren" }
     set_time: { name: "Uhrzeit setzen" }
     reset_alarm: { name: "Alarm quittieren" }
+    brazier_cleaning: { name: "Brennschale reinigen" }  # Param. 151 = 1 (MATIC)
   - platform: restart
     name: "Neustart ESP"

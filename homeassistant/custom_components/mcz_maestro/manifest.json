@@ -1,0 +1,12 @@
+{
+  "domain": "mcz_maestro",
+  "name": "MCZ Maestro",
+  "codeowners": ["@pvillmann"],
+  "config_flow": true,
+  "dependencies": ["esphome", "http", "frontend", "panel_custom", "websocket_api"],
+  "documentation": "https://github.com/pvillmann/mcz-maestro-esphome/blob/main/homeassistant/README.md",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/pvillmann/mcz-maestro-esphome/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

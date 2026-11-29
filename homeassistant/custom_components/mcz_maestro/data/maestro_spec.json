@@ -1,0 +1,3931 @@
+{
+ "db_pages": {
+  "2": {
+   "divisor": 1,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 0,
+     "index": 0,
+     "label": {
+      "de": "CLEAN PHASE IM KALTEN Z.",
+      "en": "CLEAN PHASE COLD MODE",
+      "it": "FASE CLEAN A FREDDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 28,
+     "index": 1,
+     "label": {
+      "de": "CLEAN PHASE IM WARMEN Z.",
+      "en": "CLEAN PHASE WARM MODE",
+      "it": "FASE CLEAN A CALDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 4,
+     "index": 2,
+     "label": {
+      "de": "LOAD PHASE IM KALTEN Z.",
+      "en": "LOAD PHASE COLD MODE",
+      "it": "FASE LOAD A FREDDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 32,
+     "index": 3,
+     "label": {
+      "de": "LOAD PHASE IM WARMEN Z.",
+      "en": "LOAD PHASE WARM MODE",
+      "it": "FASE LOAD A CALDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 12,
+     "index": 4,
+     "label": {
+      "de": "START 1 PHASE IM KALTEN Z.",
+      "en": "START 1 PHASE COLD MODE",
+      "it": "FASE START 1 A FREDDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 20,
+     "index": 5,
+     "label": {
+      "de": "START 2 PHASE IM KALTEN Z.",
+      "en": "START 2 PHASE COLD MODE",
+      "it": "FASE START 2 A FREDDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 40,
+     "index": 6,
+     "label": {
+      "de": "START 1 PHASE IM WARMEN Z.",
+      "en": "START 1 PHASE WARM MODE",
+      "it": "FASE START 1 A CALDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 48,
+     "index": 7,
+     "label": {
+      "de": "START 2 PHASE IM WARMEN Z.",
+      "en": "START 2 PHASE WARM MODE",
+      "it": "FASE START 2 A CALDO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 56,
+     "index": 8,
+     "label": {
+      "de": "STABILISIERUNGSPHASE",
+      "en": "STABILIZATION PHASE",
+      "it": "FASE STABILIZZAZIONE"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 64,
+     "index": 9,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 73,
+     "index": 10,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 82,
+     "index": 11,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 91,
+     "index": 12,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 100,
+     "index": 13,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 116,
+     "index": 14,
+     "label": {
+      "de": "ABSCHALTUNGSPHASE",
+      "en": "STEP OFF",
+      "it": "FASE SPEGNIMENTO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 124,
+     "index": 15,
+     "label": {
+      "de": "ABKÜHLUNGSPHASE",
+      "en": "COOLING PHASE",
+      "it": "FASE RAFFREDDAMENTO"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 130,
+     "index": 16,
+     "label": {
+      "de": "REINIGUNG LOW",
+      "en": "CLEANING LOW",
+      "it": "PULIZIA LOW"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 138,
+     "index": 17,
+     "label": {
+      "de": "REINIGUNG HIGH",
+      "en": "CLEANING HIGH",
+      "it": "PULIZIA HIGH"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 342,
+     "index": 18,
+     "label": {
+      "it": "Range TRIAC min"
+     },
+     "max": 120,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 348,
+     "index": 19,
+     "label": {
+      "it": "Range TRIAC max"
+     },
+     "max": 120,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 519,
+     "index": 20,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 528,
+     "index": 21,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 537,
+     "index": 22,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 546,
+     "index": 23,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 555,
+     "index": 24,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 564,
+     "index": 25,
+     "label": {
+      "de": "REINIGUNG LOW",
+      "en": "CLEANING LOW",
+      "it": "PULIZIA LOW"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 572,
+     "index": 26,
+     "label": {
+      "de": "REINIGUNG HIGH",
+      "en": "CLEANING HIGH",
+      "it": "PULIZIA HIGH"
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 338,
+     "index": 27,
+     "label": {
+      "de": "SCHWELLE RPM MEC. REIN.",
+      "en": "MECH.CLEAN. RPM THRESHOLD",
+      "it": "SOGLIA RPM PUL. MEC."
+     },
+     "max": 3000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' VENTILATORE FUMI"
+     }
+    }
+   ],
+   "page": "sub-parametri-ventilatore-fumi",
+   "title": {
+    "it": "VELOCITA' VENTILATORE FUMI"
+   }
+  },
+  "3": {
+   "divisor": 1,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 6,
+     "index": 0,
+     "label": {
+      "de": "LOAD PHASE IM KALTEN Z.",
+      "en": "LOAD PHASE COLD MODE",
+      "it": "FASE LOAD A FREDDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 34,
+     "index": 1,
+     "label": {
+      "de": "LOAD PHASE IM WARMEN Z.",
+      "en": "LOAD PHASE WARM MODE",
+      "it": "FASE LOAD A CALDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 14,
+     "index": 2,
+     "label": {
+      "de": "MAX START 1 PHASE KALT",
+      "en": "START 1 PHASE COLD MODE",
+      "it": "MAX FASE START 1 FREDDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 22,
+     "index": 3,
+     "label": {
+      "de": "MAX START 2 PHASE KALT",
+      "en": "START 2 PHASE COLD MODE",
+      "it": "MAX FASE START 2 FREDDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 42,
+     "index": 4,
+     "label": {
+      "de": "MAX START 1 PHASE WARM",
+      "en": "START 1 PHASE WARM MODE",
+      "it": "MAX FASE START 1 CALDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 50,
+     "index": 5,
+     "label": {
+      "de": "MAX START 2 PHASE WARM",
+      "en": "START 2 PHASE WARM MODE",
+      "it": "MAX FASE START 2 CALDO"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 58,
+     "index": 6,
+     "label": {
+      "de": "STABILISIERUNGSPHASE",
+      "en": "STABILIZATION PHASE",
+      "it": "FASE STABILIZZAZIONE"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 66,
+     "index": 7,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 75,
+     "index": 8,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 84,
+     "index": 9,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 93,
+     "index": 10,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 102,
+     "index": 11,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 132,
+     "index": 12,
+     "label": {
+      "de": "REINIGUNG LOW",
+      "en": "CLEANING LOW",
+      "it": "PULIZIA LOW"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 140,
+     "index": 13,
+     "label": {
+      "de": "REINIGUNG HIGH",
+      "en": "CLEANING HIGH",
+      "it": "PULIZIA HIGH"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 343,
+     "index": 14,
+     "label": {
+      "it": "Range TRIAC min"
+     },
+     "max": 120,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 349,
+     "index": 15,
+     "label": {
+      "it": "Range TRIAC max"
+     },
+     "max": 120,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 521,
+     "index": 16,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 530,
+     "index": 17,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 539,
+     "index": 18,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 548,
+     "index": 19,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 557,
+     "index": 20,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 566,
+     "index": 21,
+     "label": {
+      "de": "REINIGUNG LOW",
+      "en": "CLEANING LOW",
+      "it": "PULIZIA LOW"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 574,
+     "index": 22,
+     "label": {
+      "de": "REINIGUNG HIGH",
+      "en": "CLEANING HIGH",
+      "it": "PULIZIA HIGH"
+     },
+     "max": 4000,
+     "min": 0,
+     "section": {
+      "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+     }
+    }
+   ],
+   "page": "sub-parametri-coclea",
+   "title": {
+    "it": "VELOCITA' MOTORIDUTTORE COCLEA"
+   }
+  },
+  "4": {
+   "divisor": 1000,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 2,
+     "index": 0,
+     "label": {
+      "de": "CLEAN PHASE IM KALTEN Z.",
+      "en": "CLEAN PHASE COLD MODE",
+      "it": "FASE CLEAN A FREDDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 30,
+     "index": 1,
+     "label": {
+      "de": "CLEAN PHASE IM WARMEN Z.",
+      "en": "CLEAN PHASE WARM MODE",
+      "it": "FASE CLEAN A CALDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 10,
+     "index": 2,
+     "label": {
+      "de": "LOAD PHASE IM KALTEN Z.",
+      "en": "LOAD PHASE COLD MODE",
+      "it": "FASE LOAD A FREDDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 38,
+     "index": 3,
+     "label": {
+      "de": "LOAD PHASE IM WARMEN Z.",
+      "en": "LOAD PHASE WARM MODE",
+      "it": "FASE LOAD A CALDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 18,
+     "index": 4,
+     "label": {
+      "de": "MAX START 1 PHASE KALT",
+      "en": "MAX START 1 PHASE COLD MODE",
+      "it": "MAX FASE START 1 FREDDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 26,
+     "index": 5,
+     "label": {
+      "de": "MAX START 2 PHASE KALT",
+      "en": "MAX START 2 PHASE COLD MODE",
+      "it": "MAX FASE START 2 FREDDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 46,
+     "index": 6,
+     "label": {
+      "de": "MAX START 1 PHASE WARM",
+      "en": "MAX START 1 PHASE WARM MODE",
+      "it": "MAX FASE START 1 CALDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 54,
+     "index": 7,
+     "label": {
+      "de": "MAX START 2 PHASE WARM",
+      "en": "MAX START 2 PHASE WARM MODE",
+      "it": "MAX FASE START 2 CALDO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 62,
+     "index": 8,
+     "label": {
+      "de": "STABILISIERUNGSPHASE",
+      "en": "STABILIZATION PHASE",
+      "it": "FASE STABILIZZAZIONE"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 122,
+     "index": 9,
+     "label": {
+      "de": "ABSCHALTUNGSPHASE",
+      "en": "SWITCH OFF PHASE",
+      "it": "FASE SPEGNIMENTO"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 136,
+     "index": 10,
+     "label": {
+      "de": "DAUER REINIGUNG LOW",
+      "en": "DURATION CLEANING LOW",
+      "it": "DURATA PULIZIA LOW"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 144,
+     "index": 11,
+     "label": {
+      "de": "DAUER REINIGUNG HIGH",
+      "en": "DURATION CLEANING HIGH",
+      "it": "DURATA PULIZIA HIGH"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 71,
+     "index": 12,
+     "label": {
+      "de": "ZEITRAUM REINIGUNG LEISTUNG 1",
+      "en": "INTERVAL CLEANING POWER 1",
+      "it": "INTERVALLO X PULIZIA POTENZA 1"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 80,
+     "index": 13,
+     "label": {
+      "de": "ZEITRAUM REINIGUNG LEISTUNG 2",
+      "en": "INTERVAL CLEANING POWER 2",
+      "it": "INTERVALLO X PULIZIA POTENZA 2"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 89,
+     "index": 14,
+     "label": {
+      "de": "ZEITRAUM REINIGUNG LEISTUNG 3",
+      "en": "INTERVAL CLEANING POWER 3",
+      "it": "INTERVALLO X PULIZIA POTENZA 3"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 98,
+     "index": 15,
+     "label": {
+      "de": "ZEITRAUM REINIGUNG LEISTUNG 4",
+      "en": "INTERVAL CLEANING POWER 4",
+      "it": "INTERVALLO X PULIZIA POTENZA 4"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 107,
+     "index": 16,
+     "label": {
+      "de": "ZEITRAUM REINIGUNG LEISTUNG 5",
+      "en": "INTERVAL CLEANING POWER 5",
+      "it": "INTERVALLO X PULIZIA POTENZA 5"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 465,
+     "index": 17,
+     "label": {
+      "de": "MAX. ARB.ZEIT MEC. REIN",
+      "en": "MAX MECH.CLEAN. WORK TIME",
+      "it": "TEMPO MAX LAVORO PUL. MEC."
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 340,
+     "index": 18,
+     "label": {
+      "de": "MAX STUNDEN FÜR SERVICE",
+      "en": "MAX SERVICE HOURS",
+      "it": "MAX ORE SERVICE"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 484,
+     "index": 19,
+     "label": {
+      "de": "LEISTUNGSINTERVALL (SEK.)",
+      "en": "POWERS INTERVAL (SEC)",
+      "it": "INTERVALLO SCALO POTENZE (SEC)"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 526,
+     "index": 20,
+     "label": {
+      "it": "Periodo Pulizia Potenza 1"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 535,
+     "index": 21,
+     "label": {
+      "it": "Periodo Pulizia Potenza 2"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 544,
+     "index": 22,
+     "label": {
+      "it": "Periodo Pulizia Potenza 3"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 553,
+     "index": 23,
+     "label": {
+      "it": "Periodo Pulizia Potenza 4"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 562,
+     "index": 24,
+     "label": {
+      "it": "Periodo Pulizia Potenza 5"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 570,
+     "index": 25,
+     "label": {
+      "it": "Durata Pulizia Low"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 578,
+     "index": 26,
+     "label": {
+      "it": "Durata Pulizia High"
+     },
+     "max": 36000,
+     "min": 0,
+     "section": {
+      "it": "TEMPI"
+     }
+    }
+   ],
+   "page": "sub-parametri-tempi",
+   "title": {
+    "it": "TEMPI"
+   }
+  },
+  "5": {
+   "divisor": 1,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 331,
+     "index": 0,
+     "label": {
+      "de": "DELTA RAUCHGASE FUR START 2 KALT",
+      "en": "SMOKE DELTA FOR COLD START 2",
+      "it": "DELTA FUMI PER START 2 A FREDDO"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 332,
+     "index": 1,
+     "label": {
+      "de": "MIN RAUCHGASTEMP FÜR OFEN ON",
+      "en": "T SMOKES FOR STOVE ON",
+      "it": "FUMI MIN PER STUFA ACCESA"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 334,
+     "index": 2,
+     "label": {
+      "de": "RAUCHGASTEMP FÜR OFEN OFF",
+      "en": "T SMOKES FOR STOVE OFF",
+      "it": "FUMI PER OFF"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 333,
+     "index": 3,
+     "label": {
+      "de": "RAUCHGASTEMP FÜR ABGASGEBL. OFF",
+      "en": "T SMOKES FOR SMOKE FAN OFF",
+      "it": "T FUMI PER VENT FUMI OFF"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 328,
+     "index": 4,
+     "label": {
+      "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 1 ON",
+      "en": "T SMOKE FAN 1",
+      "it": "T FUMI SCAMBIATORE 1"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 329,
+     "index": 5,
+     "label": {
+      "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 2 ON",
+      "en": "T SMOKE FAN 2",
+      "it": "T FUMI SCAMBIATORE 2"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 330,
+     "index": 6,
+     "label": {
+      "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 3 ON",
+      "en": "T SMOKE FAN 3",
+      "it": "T FUMI SCAMBIATORE 3"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 178,
+     "index": 7,
+     "label": {
+      "de": "RAUCHGASTEMP VOR ALARM",
+      "en": "T SMOKES PRE-ALARM",
+      "it": "FUMI PRE ALLARME"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 180,
+     "index": 8,
+     "label": {
+      "de": "RAUCHGASTEMP ALARM",
+      "en": "T SMOKES ALARM",
+      "it": "FUMI ALLARME"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 507,
+     "index": 9,
+     "label": {
+      "de": "DELTA RAUCHGASE FUR START 2 WARM",
+      "en": "SMOKE DELTA FOR HOT START 2",
+      "it": "DELTA FUMI PER START 2 A CALDO"
+     },
+     "max": 350,
+     "min": 0,
+     "section": {
+      "it": "TEMPERATURE"
+     }
+    }
+   ],
+   "page": "sub-parametri-temperature",
+   "title": {
+    "it": "TEMPERATURE"
+   }
+  },
+  "6": {
+   "divisor": 1,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 8,
+     "index": 0,
+     "label": {
+      "de": "LOAD PHASE IM KALTEN Z.",
+      "en": "PHASE LOAD COLD",
+      "it": "FASE LOAD A FREDDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 36,
+     "index": 1,
+     "label": {
+      "de": "LOAD PHASE IM WARMEN Z.",
+      "en": "LOAD PHASE CALDO",
+      "it": "FASE LOAD A CALDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 16,
+     "index": 2,
+     "label": {
+      "de": "START 1 PHASE IM KALTEN Z.",
+      "en": "STEP 1 START COLD",
+      "it": "FASE START 1 A FREDDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 24,
+     "index": 3,
+     "label": {
+      "de": "START 2 PHASE IM KALTEN Z.",
+      "en": "STEP 2 START COLD",
+      "it": "FASE START 2 A FREDDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 44,
+     "index": 4,
+     "label": {
+      "de": "START 1 PHASE IM WARMEN Z.",
+      "en": "STEP 1 START IN HOT",
+      "it": "FASE START 1 A CALDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 52,
+     "index": 5,
+     "label": {
+      "de": "START 2 PHASE IM WARMEN Z.",
+      "en": "STEP 2 START TO HEAT",
+      "it": "FASE START 2 A CALDO"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 60,
+     "index": 6,
+     "label": {
+      "de": "STABILISIERUNGSPHASE",
+      "en": "STABILIZATION PHASE",
+      "it": "FASE STABILIZZAZIONE"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 68,
+     "index": 7,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 77,
+     "index": 8,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 86,
+     "index": 9,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 95,
+     "index": 10,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 2,
+     "cell": 104,
+     "index": 11,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 523,
+     "index": 12,
+     "label": {
+      "de": "LEISTUNG 1",
+      "en": "POWER 1",
+      "it": "POTENZA 1"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 532,
+     "index": 13,
+     "label": {
+      "de": "LEISTUNG 2",
+      "en": "POWER 2",
+      "it": "POTENZA 2"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 541,
+     "index": 14,
+     "label": {
+      "de": "LEISTUNG 3",
+      "en": "POWER 3",
+      "it": "POTENZA 3"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 550,
+     "index": 15,
+     "label": {
+      "de": "LEISTUNG 4",
+      "en": "POWER 4",
+      "it": "POTENZA 4"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 559,
+     "index": 16,
+     "label": {
+      "de": "LEISTUNG 5",
+      "en": "POWER 5",
+      "it": "POTENZA 5"
+     },
+     "max": 5000,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    },
+    {
+     "adaptive": true,
+     "bytes": 2,
+     "cell": 336,
+     "index": 17,
+     "label": {
+      "de": "FEHLER ACT. MEC. REIN. (%)",
+      "en": "ERROR MECH.CLEAN.ACTIVE(%)",
+      "it": "ERRORE ACTIVE PUL. MECC. (%)"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "it": "VALORI ACTIVE"
+     }
+    }
+   ],
+   "page": "sub-parametri-active",
+   "title": {
+    "it": "VALORI ACTIVE"
+   }
+  },
+  "8": {
+   "divisor": 1,
+   "fields": [
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 344,
+     "index": 0,
+     "label": {
+      "it": "Range TRIAC min"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 350,
+     "index": 1,
+     "label": {
+      "it": "Range TRIAC max"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 389,
+     "index": 2,
+     "label": {
+      "de": "STUFE V0",
+      "en": "LEVEL V0",
+      "it": "LIVELLO V0"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 390,
+     "index": 3,
+     "label": {
+      "de": "STUFE V1",
+      "en": "LEVEL V1",
+      "it": "LIVELLO V1"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 391,
+     "index": 4,
+     "label": {
+      "de": "STUFE V2",
+      "en": "LEVEL V2",
+      "it": "LIVELLO V2"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 392,
+     "index": 5,
+     "label": {
+      "de": "STUFE V3",
+      "en": "LEVEL V3",
+      "it": "LIVELLO V3"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 393,
+     "index": 6,
+     "label": {
+      "de": "STUFE V4",
+      "en": "LEVEL V4",
+      "it": "LIVELLO V4"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 394,
+     "index": 7,
+     "label": {
+      "de": "STUFE V5",
+      "en": "LEVEL V5",
+      "it": "LIVELLO V5"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 380,
+     "index": 8,
+     "label": {
+      "de": "BELUEFTUNG STD%",
+      "en": "VENTILATION STD%",
+      "it": "VENTILAZIONE STD %"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    },
+    {
+     "adaptive": false,
+     "bytes": 1,
+     "cell": 381,
+     "index": 9,
+     "label": {
+      "de": "BELUEFTUNG FEHLERMELDUNGEN%",
+      "en": "ALARMS VENTILATION %",
+      "it": "VENTILAZIONE ALLARMI %"
+     },
+     "max": 100,
+     "min": 0,
+     "section": {
+      "de": "VORDERER LUEFTER",
+      "en": "FRONT FAN",
+      "it": "VENTILATORE FRONTALE"
+     }
+    }
+   ],
+   "page": "sub-parametri-ventilatori-ambiente",
+   "title": {
+    "it": "VENTILATORE FRONTALE"
+   }
+  }
+ },
+ "menus": {
+  "sub-funzionalita": [
+   {
+    "hidden": false,
+    "id": "eco-stop",
+    "label": {
+     "de": "ECO STOP",
+     "en": "ECO STOP",
+     "it": "ECO STOP"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "sleep",
+    "label": {
+     "de": "SLEEP",
+     "en": "SLEEP",
+     "it": "SLEEP"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "chrono",
+    "label": {
+     "de": "CHRONO",
+     "en": "CHRONO",
+     "it": "CHRONO"
+    }
+   }
+  ],
+  "sub-impostazioni": [
+   {
+    "hidden": false,
+    "id": "carico-coclea",
+    "label": {
+     "de": "SCHNECKE AKTIVIEREN",
+     "en": "FEEDING SCREW ON",
+     "it": "ATTIVA COCLEA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "ricette",
+    "label": {
+     "de": "REZEPTUREN",
+     "en": "RECIPES",
+     "it": "RICETTE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "estate-inverno",
+    "label": {
+     "de": "SOMMER / WINTER",
+     "en": "SUMMER / WINTER",
+     "it": "ESTATE / INVERNO"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "sensore-pellet",
+    "label": {
+     "de": "PELLET-SENSOR",
+     "en": "PELLET SENSOR",
+     "it": "SENSORE PELLET"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "temperatura-avvio-pompa",
+    "label": {}
+   },
+   {
+    "hidden": false,
+    "id": "pulizia-braciere",
+    "label": {
+     "de": "BRENNSCHALE REINIG.",
+     "en": "BURNER CLEANING",
+     "it": "PULIZIA BRACIERE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "temperature-impianto",
+    "label": {
+     "de": "T. ANLAGE",
+     "en": "SYSTEM T°",
+     "it": "T° IMPIANTO"
+    }
+   }
+  ],
+  "sub-menu-tecnico": [
+   {
+    "hidden": false,
+    "id": "parametri",
+    "label": {
+     "de": "PARAMETER",
+     "en": "PARAMETERS",
+     "it": "PARAMETRI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "active-set",
+    "label": {
+     "de": "ACTIVE ON/OFF",
+     "en": "ACTIVE ON / OFF",
+     "it": "ACTIVE ON/OFF"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "temperature-impianto",
+    "label": {
+     "de": "T. ANLAGE",
+     "en": "SYSTEM T°",
+     "it": "T° IMPIANTO"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "diagnostica",
+    "label": {
+     "de": "BAUTEILTEST",
+     "en": "DIAGNOSTICS",
+     "it": "DIAGNOSTICA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "seleziona-banca-dati",
+    "label": {
+     "de": "DATENBANK WÄHLEN",
+     "en": "SELECT DATABASE",
+     "it": "SELEZIONA BANCA DATI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "spazzacamino",
+    "label": {
+     "de": "KAMINKEHRER FUNKTION",
+     "en": "GAS ANALYSIS",
+     "it": "SPAZZACAMINO"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "calibrazione-sonda-fumi",
+    "label": {
+     "de": "EICHUNG RAUCHGASSONDE",
+     "en": "SMOKE PROBE CAL.",
+     "it": "CAL. SONDA FUMI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "reset-fabbrica",
+    "label": {
+     "de": "RESET ZU WERKEINSTELLUNG",
+     "en": "FACTORY DATA RESET",
+     "it": "RESET FABBRICA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "reset-service",
+    "label": {
+     "de": "RESET SERVICE STUNDEN",
+     "en": "SERVICE HOURS RESET",
+     "it": "RESET SERVICE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "ultimi-allarmi",
+    "label": {
+     "de": "LETZTE ALARME",
+     "en": "LAST ALARMS",
+     "it": "ULTIMI ALLARMI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "ore-funzionamento",
+    "label": {
+     "de": "BETRIEB STD.",
+     "en": "WORKING HOURS",
+     "it": "ORE FUNZIONAMENTO"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "baud-seriali",
+    "label": {}
+   },
+   {
+    "hidden": false,
+    "id": "log-laboratorio",
+    "label": {}
+   }
+  ],
+  "sub-parametri": [
+   {
+    "hidden": false,
+    "id": "parametri-ventilatore-fumi",
+    "label": {
+     "de": "ABGASGEBLÄSE",
+     "en": "SMOKE FAN",
+     "it": "VENTILATORE FUMI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "parametri-coclea",
+    "label": {
+     "de": "FÖRDERSCHNECKE",
+     "en": "FEEDING SCREW",
+     "it": "COCLEA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "parametri-tempi",
+    "label": {
+     "de": "ZEITEN",
+     "en": "TIMING",
+     "it": "TEMPI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "parametri-temperature",
+    "label": {
+     "de": "TEMPERATUREN",
+     "en": "TEMPERATURES",
+     "it": "TEMPERATURE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "parametri-active",
+    "label": {
+     "de": "ACTIVE+ WERTE",
+     "en": "ACTIVE VALUES",
+     "it": "VALORI ACTIVE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "parametri-ventilatori-ambiente",
+    "label": {
+     "de": "RAUMLUEFTER",
+     "en": "AMB. FANS",
+     "it": "VENTILATORI AMB."
+    }
+   }
+  ],
+  "sub-setbase": [
+   {
+    "hidden": false,
+    "id": "lingua",
+    "label": {
+     "de": "SPRACHE",
+     "en": "LANGUAGE",
+     "it": "LINGUA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "data-ora",
+    "label": {
+     "de": "DATUM/UHRZEIT",
+     "en": "DATE AND TIME",
+     "it": "DATA E ORA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "celsius-fahrenheit",
+    "label": {
+     "de": "C°/F°",
+     "en": "° C / ° F",
+     "it": "C°/F°"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "ingressi-scheda",
+    "label": {
+     "de": "EINGÄNGE STEUERKARTE",
+     "en": "BOARD INPUTS",
+     "it": "INGRESSI SCHEDA"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "configura-sonda-wifi",
+    "label": {
+     "de": "KONF. WIFI FÜHLER",
+     "en": "WIFI PROBE CONF.",
+     "it": "CONF. SONDA WIFI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "toni",
+    "label": {
+     "de": "TON ON / OFF",
+     "en": "BEEP ON/OFF",
+     "it": "TONI ON / OFF"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "lista-dispositivi",
+    "label": {
+     "de": "GERÄTELISTE",
+     "en": "DEVICES LIST",
+     "it": "LISTA DISPOSITIVI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "accessori",
+    "label": {
+     "de": "ZUBEHOEREN",
+     "en": "ACCESSORIES",
+     "it": "ACCESSORI"
+    }
+   }
+  ],
+  "sub-settings": [
+   {
+    "hidden": false,
+    "id": "setbase",
+    "label": {
+     "de": "GRUNDEINSTELLUNG",
+     "en": "SET FACTORY PARAMETERS",
+     "it": "SET DI BASE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "funzionalita",
+    "label": {
+     "de": "FUNKTIONEN",
+     "en": "FUNCTIONALITY",
+     "it": "FUNZIONALITA'"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "impostazioni",
+    "label": {
+     "de": "EINSTELLUNGEN",
+     "en": "SETTINGS",
+     "it": "IMPOSTAZIONI"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "menu-tecnico",
+    "label": {
+     "de": "TECH. MENÜ",
+     "en": "TECHNICAL MENU",
+     "it": "MENU' TECNICO"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "menu-tecnico-ok",
+    "label": {}
+   },
+   {
+    "hidden": false,
+    "id": "versioni-dispositivi",
+    "label": {
+     "de": "SOFTWARE VERS.",
+     "en": "SOFTWARE VERS.",
+     "it": "VERS. SOFTWARE"
+    }
+   },
+   {
+    "hidden": false,
+    "id": "info",
+    "label": {
+     "de": "INFO",
+     "en": "ABOUT",
+     "it": "INFO"
+    }
+   }
+  ]
+ },
+ "pages": {
+  "sub-accessori": {
+   "accessori-non-disponibili": {
+    "de": "OPTIONAL NICHT GEFUNDEN",
+    "en": "OPTIONAL NOT FOUND",
+    "it": "NESSUN ACCESSORIO TROVATO"
+   },
+   "accessori-non-disponibili-riprova": {
+    "de": "TRY AGAIN",
+    "en": "TRY AGAIN",
+    "it": "RIPROVA"
+   },
+   "disclaimer": {
+    "de": "UM DAS VERZEICHNIS DER VORRICHTUNGEN ZU AKTUALISIEREN, KÖNNTE ES BEI EINIGEN ANDROID-VERSIONEN NOTWENDIG SEIN, DAS GPS ZU AKTIVIEREN.",
+    "en": "TO UPDATE THE LIST OF DEVICES, IN SOME ANDROID VERSIONS YOU MIGHT NEED TO ENABLE THE GPS.",
+    "it": "PER AGGIORNARE LA LISTA DISPOSITIVI, IN ALCUNE VERSIONI DI ANDROID, POTREBBE ESSERE NECESSARIO ABILITARE IL GPS."
+   }
+  },
+  "sub-active-set": {
+   "descrizione": {
+    "de": "GERÄT NOCH HEISS. DAS RESET DARF NUR IM KALTZUSTAND DURCHGEFÜHRT WERDEN.",
+    "en": "PRODUCT IS STILL IN TEMPERATURE.   RESET SHOULD ONLY BE PERFORMED WITH A COLD EQUIPMENT.",
+    "it": "PRODOTTO ANCORA IN TEMPERATURA. IL RESET DEVE ESSERE ESEGUITO SOLO AD APPARECCHIATURA FREDDA."
+   },
+   "invia-parametri": {
+    "de": "RESET ACTIVE",
+    "en": "RESET ACTIVE",
+    "it": "RESET ACTIVE"
+   },
+   "reset-active-title": {
+    "de": "RESET ACTIVE",
+    "en": "RESET ACTIVE",
+    "it": "RESET ACTIVE"
+   },
+   "valore-attuale-label": {
+    "de": "IST-WERT",
+    "en": "ACTUAL VALUE",
+    "it": "VALORE ATTUALE"
+   }
+  },
+  "sub-chrono": {
+   "annulla-chrono": {
+    "de": "ABBRECHEN",
+    "en": "CANCEL",
+    "it": "ANNULLA"
+   },
+   "copia-chrono": {
+    "de": "COPY",
+    "en": "COPY",
+    "it": "COPIA"
+   },
+   "incolla-chrono": {
+    "de": "PASTE",
+    "en": "PASTE",
+    "it": "INCOLLA"
+   },
+   "legenda-chrono": {
+    "de": "PRESS AND HOLD TO COPY A DAY",
+    "en": "PRESS AND HOLD TO COPY A DAY",
+    "it": "TENERE PREMUTO PER COPIARE UN GIORNO"
+   },
+   "temperatura-1": {
+    "de": "TEMPERATUR T1",
+    "en": "TEMPERATURE T1",
+    "it": "TEMPERATURA T1"
+   },
+   "temperatura-2": {
+    "de": "TEMPERATUR T2",
+    "en": "TEMPERATURE T2",
+    "it": "TEMPERATURA T2"
+   },
+   "temperatura-3": {
+    "de": "TEMPERATUR T3",
+    "en": "TEMPERATURE T3",
+    "it": "TEMPERATURA T3"
+   },
+   "temperature-chrono-error": {
+    "de": "STELLEN SIE SICHER, DASS T1 NIEDRIGER ALS T2 IST, T2 NIEDRIGER ALS T3 IST UND T1-T2-T3 ZWISCHEN 5 UND 35 GRAD LIEGEN",
+    "en": "VERIFY THAT T1 IS LOWER THAN T2, T2 IS LOWER THAN T3 AND T1-T2-T3 ARE BETWEEN 5 AND 35 DEGREES",
+    "it": "VERIFICARE CHE T1 SIA INFERIORE A T2, T2 SIA INFERIORE A T3 E T1-T2-T3 SIANO COMPRESE TRA 5 E 35 GRADI"
+   }
+  },
+  "sub-chrono-temperature": {
+   "temperatura-1": {
+    "de": "TEMPERATUR T1",
+    "en": "TEMPERATURE T1",
+    "it": "TEMPERATURA T1"
+   },
+   "temperatura-2": {
+    "de": "TEMPERATUR T2",
+    "en": "TEMPERATURE T2",
+    "it": "TEMPERATURA T2"
+   },
+   "temperatura-3": {
+    "de": "TEMPERATUR T3",
+    "en": "TEMPERATURE T3",
+    "it": "TEMPERATURA T3"
+   }
+  },
+  "sub-configura-sonda-wifi": {
+   "label-intervallo": {
+    "de": "ZEITSPANNE (MIN)",
+    "en": "INTERVAL (MIN)",
+    "it": "INTERVALLO (MIN)"
+   },
+   "label-intervallo-estate": {
+    "de": "ZEITSPANNE SOMMER (MIN)",
+    "en": "SUMMER MODE INTERVAL (MIN)",
+    "it": "INTERVALLO MOD. ESTATE (MIN)"
+   },
+   "sonda-wifi-optional": {
+    "de": "WIFI FÜHLER, ALS OPTIONAL VERKAUFT. MIT DEM GEBIETSHÄNDLER DIE VERFÜGBARKEIT ÜBERPRÜFEN.",
+    "en": "WIFI PROBE SOLD AS OPTIONAL FEATURE. CHECK AVAILABILITY WITH YOUR LOCAL RETAILER.",
+    "it": "SONDA WIFI VENDUTA COME OPTIONAL. VERIFICARE LA DISPONIBILITA' COL RIVENDITORE DI ZONA."
+   }
+  },
+  "sub-connetti-dispositivo-direct": {
+   "back-button": {
+    "de": "BEVORZUGTE",
+    "en": "FAVORITE",
+    "it": "PREFERITI"
+   },
+   "connect-error": {
+    "de": "ALLE FELDER KORREKT EINGEBEN UND PASSWORT KONTROLLIEREN.",
+    "en": "PROPERLY FILL ALL FIELDS AND CHECK PASSWORD",
+    "it": "INSERIRE CORRETTAMENTE TUTTI I CAMPI E CONTROLLARE LA PASSWORD."
+   },
+   "connessione-con-error": {
+    "de": "VERBINDUNG NICHT ERFOLGT MIT:",
+    "en": "COULD NOT CONNECT WITH:",
+    "it": "NON È STATO POSSIBILE CONNETTERSI CON:"
+   },
+   "connessione-con-popup": {
+    "de": "IN VERBINDUNG MIT:",
+    "en": "CONNECTING WITH:",
+    "it": "IN CONNESSIONE CON:"
+   },
+   "disclaimer": {
+    "de": "UM DAS VERZEICHNIS DER VORRICHTUNGEN ZU AKTUALISIEREN, KÖNNTE ES BEI EINIGEN ANDROID-VERSIONEN NOTWENDIG SEIN, DAS GPS ZU AKTIVIEREN.",
+    "en": "TO UPDATE THE LIST OF DEVICES, IN SOME ANDROID VERSIONS YOU MIGHT NEED TO ENABLE THE GPS.",
+    "it": "PER AGGIORNARE LA LISTA DISPOSITIVI, IN ALCUNE VERSIONI DI ANDROID, POTREBBE ESSERE NECESSARIO ABILITARE IL GPS."
+   },
+   "label-nome-dispositivo": {
+    "de": "GERÄTENAME",
+    "en": "DEVICE NAME",
+    "it": "NOME DEL DISPOSITIVO"
+   },
+   "loading-error": {
+    "de": "VERBINDUNGSFEHLER. NEU VERBINDEN.",
+    "en": "LOADING ERROR. TRY TO CONNECT AGAIN.",
+    "it": "ERRORE IN CARICAMENTO. RIPROVARE LA CONNESSIONE."
+   },
+   "refresh-list": {
+    "de": "UPDATE",
+    "en": "UPDATE",
+    "it": "AGGIORNA"
+   }
+  },
+  "sub-connetti-dispositivo-remoto": {
+   "label-mac-address": {
+    "de": "MAC REMOTE ADRESSE",
+    "en": "REMOTE MAC ADDRESS",
+    "it": "MAC ADDRESS REMOTO"
+   },
+   "label-nome-dispositivo": {
+    "de": "GERÄTENAME",
+    "en": "DEVICE NAME",
+    "it": "NOME DEL DISPOSITIVO"
+   },
+   "label-serial-number": {
+    "de": "SERIEN NR.",
+    "en": "SERIAL NUMBER",
+    "it": "SERIAL NUMBER"
+   },
+   "remoto-connessione-error": {
+    "de": "KONTROLLE DATENVERBINDUNG ODER WIFI VERBINDUNG",
+    "en": "VERIFY YOUR DATA OR WI-FI CONNECTION.",
+    "it": "VERIFICARE LA CONNESSIONE DATI O LA CONNESSIONE WIFI."
+   },
+   "remoto-disconnessione-error": {
+    "de": "SERVER NICHT VERBUNDEN. BITTE DATENVERBINDUNG ODER WIFI KONTROLLIEREN.",
+    "en": "DISCONNECTED SERVER. PLEASE CHECK THE DATA OR WIFI CONNECTION.",
+    "it": "SERVER DISCONNESSO. SI PREGA DI CONTROLLARE LA CONNESSIONE DATI O WIFI."
+   },
+   "remoto-server-error": {
+    "de": "SERVER NICHT ERREICHBAR. BITTE DATENVERBINDUNG ODER WIFI KONTROLLIEREN.",
+    "en": "SERVER NOT CONNECTED. PLEASE CHECK THE DATA OR WIFI CONNECTION.",
+    "it": "SERVER NON RAGGIUNGIBILE. SI PREGA DI CONTROLLARE LA CONNESSIONE DATI O WIFI."
+   },
+   "remoto-stufa-non-connessa": {
+    "de": "OFEN NICHT ERREICHBAR. DIE WLAN-VERBINDUNG MIT DEM ROUTER ÜBERPRÜFEN.",
+    "en": "THE STOVE CANNOT BE REACHED. CHECK THE CONNECTION WITH THE WIFI ROUTER.",
+    "it": "STUFA NON RAGGIUNGIBILE. CONTROLLARE LA CONNESSIONE CON IL ROUTER WIFI."
+   }
+  },
+  "sub-data-ora": {
+   "aaaa": {
+    "de": "JAHR",
+    "en": "YYYY",
+    "it": "AAAA"
+   },
+   "button-save-datatime": {
+    "de": "SPEICHERN",
+    "en": "SAVE",
+    "it": "SALVA"
+   },
+   "minuti": {
+    "de": "UHRZEIT MIN.",
+    "en": "MINUTES",
+    "it": "MINUTI"
+   },
+   "mm": {
+    "de": "MONAT",
+    "en": "MM",
+    "it": "MM"
+   },
+   "ore": {
+    "de": "UHRZEIT STD.",
+    "en": "HOURS",
+    "it": "ORE"
+   }
+  },
+  "sub-diagnostica": {
+   "diagnostica-title": {
+    "de": "BAUTEILTEST",
+    "en": "DIAGNOSTICS",
+    "it": "DIAGNOSTICA"
+   },
+   "label-3-vie": {
+    "de": "3 WAY VALVE",
+    "en": "3 WAY VALVE",
+    "it": "VALVOLA 3 VIE"
+   },
+   "label-active": {
+    "de": "ACTIVE SENSOR",
+    "en": "ACTIVE",
+    "it": "ACTIVE"
+   },
+   "label-candeletta": {
+    "de": "ZÜNDKERZE",
+    "en": "IGNITOR",
+    "it": "CANDELETTA"
+   },
+   "label-pompa-pwm": {
+    "de": "PWM PUMP",
+    "en": "PWM PUMP",
+    "it": "POMPA PWM"
+   },
+   "label-rpm-coclea": {
+    "de": "U/MIN FORDERSCHNECKE",
+    "en": "RPM FEEDING SCREW",
+    "it": "RPM COCLEA"
+   },
+   "label-rpm-fumi": {
+    "de": "U/MIN RAUCHGASGEBL.",
+    "en": "RPM SMOKES",
+    "it": "RPM FUMI"
+   },
+   "label-ventilatore-canalizzata-1": {
+    "de": "WARMLUFTVENT. KANAL 1 %",
+    "en": "DUCTED FAN 1 %",
+    "it": "VENTILATORE CANALIZZATA 1 %"
+   },
+   "label-ventilatore-canalizzata-2": {
+    "de": "WARMLUFTVENT. KANAL 2 %",
+    "en": "DUCTED FAN 2 %",
+    "it": "VENTILATORE CANALIZZATA 2 %"
+   },
+   "label-ventilatore-frontale": {
+    "de": "WARMLUFTVENT. VORNE %",
+    "en": "FRONT FAN %",
+    "it": "VENTILATORE FRONTALE %"
+   },
+   "live-title": {
+    "de": "GEMESSENE WERTEN",
+    "en": "LIVE VALUES",
+    "it": "VALORI LIVE"
+   }
+  },
+  "sub-eco-stop": {
+   "label-isteresi-discesa": {
+    "de": "PROG. WIEDERZÜNDUNG (C°)",
+    "en": "IGNITION HYSTERESIS (° C)",
+    "it": "ISTERESI RIACCENSIONE (°C)"
+   },
+   "label-ritardo-ingresso": {
+    "de": "ZÜNDUNG MIT ZEITVERZUG (MIN)",
+    "en": "ACTIVATION DELAY (MIN)",
+    "it": "RITARDO ATTIVAZIONE (MIN)"
+   }
+  },
+  "sub-home": {
+   "alert-potenza-non-adeguata": {
+    "de": "DIE GEWÄHLTE LEISTUNG IST NICHT EINSTELLBAR, WEIL DIE GESCHWINDIGKEIT DER RAUMLÜFTER NICHT GEEIGNET IST.  DIE RAUMLÜFTERGESCHWINDIGKEIT ERHÖHEN UND ERNEUT DIE GEWÜNSCHTE LEISTUNG WÄHLEN.",
+    "en": "THE SELECTED POWER CANNOT BE SET BECAUSE THE SPEED OF THE ROOM FANS IS NOT ADEQUATE.  INCREASE THE SPEED OF THE ROOM FANS AND AGAIN SELECT THE DESIRED POWER.",
+    "it": "LA POTENZA SELEZIONATA NON È IMPOSTABILE POICHÈ LA VELOCITÀ DEI VENTILATORI AMBIENTE NON È ADEGUATA.  AUMENTARE LA VELOCITÀ DEI VENTILATORI AMBIENTE E SELEZIONARE NUOVAMENTE LA POTENZA DESIDERATA."
+   },
+   "auto-mode-auto": {
+    "de": "AUTO",
+    "en": "AUTO",
+    "it": "AUTO"
+   },
+   "auto-mode-man": {
+    "de": "MAN",
+    "en": "MAN",
+    "it": "MAN"
+   },
+   "chrono-attivazione": {
+    "de": "MÖCHTEN SIE DEN ZEITTHERMOSTAT AKTIVIEREN?",
+    "en": "TURN ON PROGRAMMABLE THERMOSTAT?",
+    "it": "DESIDERI ATTIVARE IL CHRONOTERMOSTATO?"
+   },
+   "chrono-disattivazione": {
+    "de": "MÖCHTEN SIE DEN ZEITTHERMOSTAT DEAKTIVIEREN?",
+    "en": "TURN OFF PROGRAMMABLE THERMOSTAT?",
+    "it": "DESIDERI DISATTIVARE IL CHRONOTERMOSTATO?"
+   },
+   "eco-stop-attivazione": {
+    "de": "MÖCHTEN SIE DIE FUNKTION ECOSTOP AKTIVIEREN?",
+    "en": "TURN ON ECOSTOP FUNCTION?",
+    "it": "DESIDERI ATTIVARE LA FUNZIONE ECOSTOP?"
+   },
+   "eco-stop-disattivazione": {
+    "de": "MÖCHTEN SIE DIE FUNKTION ECOSTOP DEAKTIVIEREN?",
+    "en": "TURN OFF ECOSTOP FUNCTION?",
+    "it": "DESIDERI DISATTIVARE LA FUNZIONE ECOSTOP?"
+   },
+   "eco-stop-off": {
+    "de": "ECO OFF",
+    "en": "ECO OFF",
+    "it": "ECO OFF"
+   },
+   "eco-stop-on": {
+    "de": "ECO ON",
+    "en": "ECO ON",
+    "it": "ECO ON"
+   },
+   "label-chrono-attivo": {
+    "de": "ZEITTHERMOSTAT AKTIV",
+    "en": "PROGRAMMABLE THERMOSTAT ON",
+    "it": "CHRONOTERMOSTATO ATTIVO"
+   },
+   "label-slient-mode": {
+    "de": "BETRIEBSART SILENT AKTIV",
+    "en": "SILENT MODE ON",
+    "it": "MODALITA' SILENT ATTIVA"
+   },
+   "label-termostato-attivo": {
+    "de": "EINGANG RAUM ZEITTHERMOSTAT",
+    "en": "ROOM INPUT THERMOSTAT",
+    "it": "INGRESSO AMBIENTE TERMOSTATO"
+   }
+  },
+  "sub-info": {
+   "label-stato": {
+    "de": "ZUSTAND :",
+    "en": "STATE:",
+    "it": "STATO:"
+   }
+  },
+  "sub-ingressi-scheda": {
+   "boiler-sonda": {
+    "de": "BOILER SONDE",
+    "en": "PROBE BOILER",
+    "it": "BOILER SONDA"
+   },
+   "boiler-termostato": {
+    "de": "BOILER THERMOSTAT",
+    "en": "THERMOSTAT BOILER",
+    "it": "BOILER TERMOSTATO"
+   },
+   "errore": {
+    "de": "WIFI FÜHLER NICHT VORHANDEN. KONTROLLE BATTERIE ODER ERSTVERBINDUNG HERSTELLEN.",
+    "en": "WIFI PROBE NOT AVAILABLE. CHECK BATTERIES OR TRY THE FIRST CONNECTION.",
+    "it": "SONDA WIFI NON DISPONIBILE. CONTROLLARE LE BATTERIE O EFFETTUARE LA PRIMA CONNESSIONE."
+   },
+   "guasto-sonda-ambiente": {
+    "de": "ALARM RAUMFÜHLER",
+    "en": "FAILURE AMBIENT PROBE",
+    "it": "GUASTO SONDA AMBIENTE"
+   },
+   "kit-sanitario": {
+    "de": "SET BRAUCHWASSER",
+    "en": "DHW KIT",
+    "it": "KIT SANITARIO"
+   },
+   "puffer-sonda-alta": {
+    "de": "PUFFER HOHE SONDE",
+    "en": "HIGH PROBE PUFFER",
+    "it": "PUFFER SONDA ALTA"
+   },
+   "puffer-sonda-bassa": {
+    "de": "PUFFER NIEDRIGE SONDE",
+    "en": "LOW PROBE PUFFER",
+    "it": "PUFFER SONDA BASSA"
+   },
+   "puffer-termostato": {
+    "de": "PUFFER THERMOSTAT",
+    "en": "THERMOSTAT PUFFER",
+    "it": "PUFFER TERMOSTATO"
+   },
+   "sonda-ambiente": {
+    "de": "RAUMFÜHLER",
+    "en": "AMB. PROBE",
+    "it": "SONDA AMB."
+   },
+   "sonda-ritorno-caldaia": {
+    "de": "SONDE RÜCKLAUF HEIZKESSEL",
+    "en": "BOILER RETURN PROBE",
+    "it": "SONDA RITORNO CALDAIA"
+   },
+   "sonda-wifi": {
+    "de": "WIFI FÜHLER",
+    "en": "WIFI PROBE",
+    "it": "SONDA WIFI"
+   },
+   "sonda-wifi-disconnessa": {
+    "de": "WIFI FÜHLER GETRENNT",
+    "en": "WIFI PROBE DISCONNECTED",
+    "it": "SONDA WIFI DISCONNESSA"
+   },
+   "termostato": {
+    "de": "THERMOSTAT",
+    "en": "THERMOSTAT",
+    "it": "TERMOSTATO"
+   },
+   "title-ingressi-scheda": {
+    "de": "EINGÄNGE STEUERKARTE",
+    "en": "BOARD INPUTS",
+    "it": "INGRESSI SCHEDA"
+   },
+   "title-ingresso-ambiente": {
+    "de": "EINGANG RAUM",
+    "en": "ROOM INPUT",
+    "it": "INGRESSO AMBIENTE"
+   },
+   "title-ingresso-flux": {
+    "de": "EINGANG FLUX",
+    "en": "FLUX INPUT",
+    "it": "INGRESSO FLUX"
+   },
+   "title-ingresso-ntc2": {
+    "de": "EINGANG NTC 2",
+    "en": "NTC 2 INPUT",
+    "it": "INGRESSO NTC 2"
+   },
+   "title-ingresso-ntc3": {
+    "de": "EINGANG NTC 3",
+    "en": "NTC 3 INPUT",
+    "it": "INGRESSO NTC 3"
+   },
+   "title-ingresso-ntc4": {
+    "de": "EINGANG NTC 4",
+    "en": "NTC 4 INPUT",
+    "it": "INGRESSO NTC 4"
+   }
+  },
+  "sub-ingresso-ambiente": {
+   "invia-parametri": {
+    "de": "OK",
+    "en": "OK",
+    "it": "OK"
+   }
+  },
+  "sub-lingua": {
+   "button-save-lingua": {
+    "de": "SPEICHERN",
+    "en": "SAVE",
+    "it": "SALVA"
+   }
+  },
+  "sub-lista-dispositivi": {
+   "crea-nome-dispositivo": {
+    "de": "GERÄTENAME",
+    "en": "DEVICE NAME",
+    "it": "NOME DEL DISPOSITIVO"
+   },
+   "lista-non-disponibile": {
+    "de": "SIE SIND MIT IHREM OFEN VERBUNDEN.  BLEIBEN SIE, UM DIE VERBINDUNG \"WIFI HOME\" AUFRECHTZUERHALTEN, IM EMPFANGSBEREICH DES OFENS.  FÜR DIE BENUTZUNG DER FERNGESTEUERTEN VERBINDUNG MÜSSEN SIE DIE VERBINDUNG MIT DEM OFEN TRENNEN UND EINE DATENVERBINDUNG AKTIVIEREN.",
+    "en": "YOU ARE CONNECTED TO YOUR STOVE.  TO CONTINUE USING THE \"WIFI HOME\" CONNECTION STAY WITHIN YOUR STOVE’S SIGNAL RANGE.  IF YOU WANT TO USE THE REMOTE CONNECTION, DISCONNECT FROM THE STOVE AND ACTIVATE A DATA CONNECTION.",
+    "it": "SEI CONNESSO ALLA TUA STUFA.  PER CONTINUARE AD UTILIZZARE LA CONNESSIONE \"WIFI HOME\" MANTIENITI NEL RAGGIO DI COPERTURA DELLA TUA STUFA.  SE VUOI UTILIZZARE LA CONNESSIONE REMOTA, DISCONNETTITI DALLA STUFA ED ATTIVA UNA CONNESSIONE DATI."
+   },
+   "msg-delete": {
+    "de": "LÖSCHEN?",
+    "en": "DO YOU WANT TO REMOVE",
+    "it": "VUOI ELIMINARE"
+   },
+   "nessuna-connessione": {
+    "de": "NICHT VERBUNDEN",
+    "en": "NOT CONNECTED",
+    "it": "NON CONNESSO"
+   }
+  },
+  "sub-ore-funzionamento": {
+   "minuti-allo-spegnimento": {
+    "de": "ZEIT ZUR ABSCHALTUNG",
+    "en": "MINUTES TO SWITCH OFF",
+    "it": "MINUTI ALLO SPEGNIMENTO"
+   },
+   "numero-accensioni": {
+    "de": "ZÜNDUNG NR.",
+    "en": "IGNITIONS NUMBER",
+    "it": "NUMERO ACCENSIONI"
+   },
+   "ore-al-service": {
+    "de": "SERVICE STD.",
+    "en": "HOURS TO SERVICE",
+    "it": "ORE AL SERVICE"
+   },
+   "ore-totali": {
+    "de": "GESAMT STD.",
+    "en": "TOTAL HOURS",
+    "it": "ORE TOTALI"
+   },
+   "potenza-1": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "potenza-2": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "potenza-3": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   },
+   "potenza-4": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "potenza-5": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   }
+  },
+  "sub-pagina-configurazione-diretto": {
+   "elenco-1": {
+    "de": "IM EINSTELLUNGSMENÜ IHRES TELEFONS DEN MENÜPUNKT \"WI-FI\" ANWÄHLEN UND DAS NETZ MIT DEM \"NAMEN\" AUSWÄHLEN, DER SICH AUF DER ETIKETTE BEFINDET.",
+    "en": "FROM THE SETTINGS ON YOUR PHONE, OPEN \"WI-FI\" AND SELECT THE NETWORK WITH THE \"NAME\" FOUND ON THE LABEL.",
+    "it": "DALLE IMPOSTAZIONI DEL TUO TELEFONO, APRI LA VOCE \"WI-FI\" E SELEZIONA LA RETE CON IL \"NOME\" CHE TROVI RIPORTATO IN ETICHETTA."
+   },
+   "elenco-2": {
+    "de": "GEBEN SIE DAS PASSWORT EIN UND ÖFFNEN SIE NACH DEM VERBINDUNGSAUFBAU ERNEUT DIE APP MCZ MAESTRO.",
+    "en": "ENTER THE PASSWORD AND WHEN THE CONNECTION HAS BEEN ESTABLISHED, REOPEN THE APP MCZ MAESTRO.",
+    "it": "INSERISCI LA PASSWORD E UNA VOLTA EFFETTUATO IL COLLEGAMENTO RIAPRI L'APP MCZ MAESTRO."
+   },
+   "nb-attiva-localizzazione": {
+    "de": "DAMIT DIE ANWENDUNG KANN DAS GERÄT ERKENNEN, SIE MÜSSEN STANDORT AUF IHREM ANDROID-HANDY ZULASSEN.",
+    "en": "SO THAT THE APPLICATION CAN DETECT THE DEVICE, YOU MUST  ALLOW LOCATION ON YOUR ANDROID PHONE.",
+    "it": "PER POTER RILEVARE IL DISPOSITIVO, È NECESSARIO CONSENTIRE L'ACCESSO ALLA POSIZIONE SUL TUO TELEFONO ANDROID."
+   },
+   "nessuna-connessione-titolo": {
+    "de": "IST IHR PRODUKT NICHT MIT DEM INTERNET VERBUNDEN?",
+    "en": "IS YOUR PRODUCT NOT CONNECTED TO THE INTERNET?",
+    "it": "IL TUO PRODOTTO NON È COLLEGATO AD INTERNET?"
+   },
+   "text-1": {
+    "de": "FÜR DEN DIREKTEN -WIFI HOME- ZUGRIFF AUF IHREN OFEN FÜHREN SIE FOLGENDE SCHRITTE AUS:",
+    "en": "FOR DIRECT ACCESS TO -WIFI HOME- PERFORM THE FOLLOWING STEPS AT YOUR STOVE:",
+    "it": "PER ACCEDERE DIRETTAMENTE -WIFI HOME- ALLA TUA STUFA ESEGUI I SEGUENTI PASSAGGI:"
+   }
+  },
+  "sub-parametri-active": {
+   "label-indice-0": {
+    "de": "LOAD PHASE IM KALTEN Z.",
+    "en": "PHASE LOAD COLD",
+    "it": "FASE LOAD A FREDDO"
+   },
+   "label-indice-1": {
+    "de": "LOAD PHASE IM WARMEN Z.",
+    "en": "LOAD PHASE CALDO",
+    "it": "FASE LOAD A CALDO"
+   },
+   "label-indice-10": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-11": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-12": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "label-indice-13": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-14": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   },
+   "label-indice-15": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-16": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-17": {
+    "de": "FEHLER ACT. MEC. REIN. (%)",
+    "en": "ERROR MECH.CLEAN.ACTIVE(%)",
+    "it": "ERRORE ACTIVE PUL. MECC. (%)"
+   },
+   "label-indice-2": {
+    "de": "START 1 PHASE IM KALTEN Z.",
+    "en": "STEP 1 START COLD",
+    "it": "FASE START 1 A FREDDO"
+   },
+   "label-indice-3": {
+    "de": "START 2 PHASE IM KALTEN Z.",
+    "en": "STEP 2 START COLD",
+    "it": "FASE START 2 A FREDDO"
+   },
+   "label-indice-4": {
+    "de": "START 1 PHASE IM WARMEN Z.",
+    "en": "STEP 1 START IN HOT",
+    "it": "FASE START 1 A CALDO"
+   },
+   "label-indice-5": {
+    "de": "START 2 PHASE IM WARMEN Z.",
+    "en": "STEP 2 START TO HEAT",
+    "it": "FASE START 2 A CALDO"
+   },
+   "label-indice-6": {
+    "de": "STABILISIERUNGSPHASE",
+    "en": "STABILIZATION PHASE",
+    "it": "FASE STABILIZZAZIONE"
+   },
+   "label-indice-7": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "label-indice-8": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-9": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   }
+  },
+  "sub-parametri-coclea": {
+   "label-indice-0": {
+    "de": "LOAD PHASE IM KALTEN Z.",
+    "en": "LOAD PHASE COLD MODE",
+    "it": "FASE LOAD A FREDDO"
+   },
+   "label-indice-1": {
+    "de": "LOAD PHASE IM WARMEN Z.",
+    "en": "LOAD PHASE WARM MODE",
+    "it": "FASE LOAD A CALDO"
+   },
+   "label-indice-10": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-11": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-12": {
+    "de": "REINIGUNG LOW",
+    "en": "CLEANING LOW",
+    "it": "PULIZIA LOW"
+   },
+   "label-indice-13": {
+    "de": "REINIGUNG HIGH",
+    "en": "CLEANING HIGH",
+    "it": "PULIZIA HIGH"
+   },
+   "label-indice-16": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "label-indice-17": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-18": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   },
+   "label-indice-19": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-2": {
+    "de": "MAX START 1 PHASE KALT",
+    "en": "START 1 PHASE COLD MODE",
+    "it": "MAX FASE START 1 FREDDO"
+   },
+   "label-indice-20": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-21": {
+    "de": "REINIGUNG LOW",
+    "en": "CLEANING LOW",
+    "it": "PULIZIA LOW"
+   },
+   "label-indice-22": {
+    "de": "REINIGUNG HIGH",
+    "en": "CLEANING HIGH",
+    "it": "PULIZIA HIGH"
+   },
+   "label-indice-3": {
+    "de": "MAX START 2 PHASE KALT",
+    "en": "START 2 PHASE COLD MODE",
+    "it": "MAX FASE START 2 FREDDO"
+   },
+   "label-indice-4": {
+    "de": "MAX START 1 PHASE WARM",
+    "en": "START 1 PHASE WARM MODE",
+    "it": "MAX FASE START 1 CALDO"
+   },
+   "label-indice-5": {
+    "de": "MAX START 2 PHASE WARM",
+    "en": "START 2 PHASE WARM MODE",
+    "it": "MAX FASE START 2 CALDO"
+   },
+   "label-indice-6": {
+    "de": "STABILISIERUNGSPHASE",
+    "en": "STABILIZATION PHASE",
+    "it": "FASE STABILIZZAZIONE"
+   },
+   "label-indice-7": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "label-indice-8": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-9": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   }
+  },
+  "sub-parametri-temperature": {
+   "label-indice-0": {
+    "de": "DELTA RAUCHGASE FUR START 2 KALT",
+    "en": "SMOKE DELTA FOR COLD START 2",
+    "it": "DELTA FUMI PER START 2 A FREDDO"
+   },
+   "label-indice-1": {
+    "de": "MIN RAUCHGASTEMP FÜR OFEN ON",
+    "en": "T SMOKES FOR STOVE ON",
+    "it": "FUMI MIN PER STUFA ACCESA"
+   },
+   "label-indice-2": {
+    "de": "RAUCHGASTEMP FÜR OFEN OFF",
+    "en": "T SMOKES FOR STOVE OFF",
+    "it": "FUMI PER OFF"
+   },
+   "label-indice-3": {
+    "de": "RAUCHGASTEMP FÜR ABGASGEBL. OFF",
+    "en": "T SMOKES FOR SMOKE FAN OFF",
+    "it": "T FUMI PER VENT FUMI OFF"
+   },
+   "label-indice-4": {
+    "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 1 ON",
+    "en": "T SMOKE FAN 1",
+    "it": "T FUMI SCAMBIATORE 1"
+   },
+   "label-indice-5": {
+    "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 2 ON",
+    "en": "T SMOKE FAN 2",
+    "it": "T FUMI SCAMBIATORE 2"
+   },
+   "label-indice-6": {
+    "de": "ABGASTEMP FÜR RAUMLUFTVENTIL. 3 ON",
+    "en": "T SMOKE FAN 3",
+    "it": "T FUMI SCAMBIATORE 3"
+   },
+   "label-indice-7": {
+    "de": "RAUCHGASTEMP VOR ALARM",
+    "en": "T SMOKES PRE-ALARM",
+    "it": "FUMI PRE ALLARME"
+   },
+   "label-indice-8": {
+    "de": "RAUCHGASTEMP ALARM",
+    "en": "T SMOKES ALARM",
+    "it": "FUMI ALLARME"
+   },
+   "label-indice-9": {
+    "de": "DELTA RAUCHGASE FUR START 2 WARM",
+    "en": "SMOKE DELTA FOR HOT START 2",
+    "it": "DELTA FUMI PER START 2 A CALDO"
+   }
+  },
+  "sub-parametri-tempi": {
+   "label-indice-0": {
+    "de": "CLEAN PHASE IM KALTEN Z.",
+    "en": "CLEAN PHASE COLD MODE",
+    "it": "FASE CLEAN A FREDDO"
+   },
+   "label-indice-1": {
+    "de": "CLEAN PHASE IM WARMEN Z.",
+    "en": "CLEAN PHASE WARM MODE",
+    "it": "FASE CLEAN A CALDO"
+   },
+   "label-indice-10": {
+    "de": "DAUER REINIGUNG LOW",
+    "en": "DURATION CLEANING LOW",
+    "it": "DURATA PULIZIA LOW"
+   },
+   "label-indice-11": {
+    "de": "DAUER REINIGUNG HIGH",
+    "en": "DURATION CLEANING HIGH",
+    "it": "DURATA PULIZIA HIGH"
+   },
+   "label-indice-12": {
+    "de": "ZEITRAUM REINIGUNG LEISTUNG 1",
+    "en": "INTERVAL CLEANING POWER 1",
+    "it": "INTERVALLO X PULIZIA POTENZA 1"
+   },
+   "label-indice-13": {
+    "de": "ZEITRAUM REINIGUNG LEISTUNG 2",
+    "en": "INTERVAL CLEANING POWER 2",
+    "it": "INTERVALLO X PULIZIA POTENZA 2"
+   },
+   "label-indice-14": {
+    "de": "ZEITRAUM REINIGUNG LEISTUNG 3",
+    "en": "INTERVAL CLEANING POWER 3",
+    "it": "INTERVALLO X PULIZIA POTENZA 3"
+   },
+   "label-indice-15": {
+    "de": "ZEITRAUM REINIGUNG LEISTUNG 4",
+    "en": "INTERVAL CLEANING POWER 4",
+    "it": "INTERVALLO X PULIZIA POTENZA 4"
+   },
+   "label-indice-16": {
+    "de": "ZEITRAUM REINIGUNG LEISTUNG 5",
+    "en": "INTERVAL CLEANING POWER 5",
+    "it": "INTERVALLO X PULIZIA POTENZA 5"
+   },
+   "label-indice-17": {
+    "de": "MAX. ARB.ZEIT MEC. REIN",
+    "en": "MAX MECH.CLEAN. WORK TIME",
+    "it": "TEMPO MAX LAVORO PUL. MEC."
+   },
+   "label-indice-18": {
+    "de": "MAX STUNDEN FÜR SERVICE",
+    "en": "MAX SERVICE HOURS",
+    "it": "MAX ORE SERVICE"
+   },
+   "label-indice-19": {
+    "de": "LEISTUNGSINTERVALL (SEK.)",
+    "en": "POWERS INTERVAL (SEC)",
+    "it": "INTERVALLO SCALO POTENZE (SEC)"
+   },
+   "label-indice-2": {
+    "de": "LOAD PHASE IM KALTEN Z.",
+    "en": "LOAD PHASE COLD MODE",
+    "it": "FASE LOAD A FREDDO"
+   },
+   "label-indice-3": {
+    "de": "LOAD PHASE IM WARMEN Z.",
+    "en": "LOAD PHASE WARM MODE",
+    "it": "FASE LOAD A CALDO"
+   },
+   "label-indice-4": {
+    "de": "MAX START 1 PHASE KALT",
+    "en": "MAX START 1 PHASE COLD MODE",
+    "it": "MAX FASE START 1 FREDDO"
+   },
+   "label-indice-5": {
+    "de": "MAX START 2 PHASE KALT",
+    "en": "MAX START 2 PHASE COLD MODE",
+    "it": "MAX FASE START 2 FREDDO"
+   },
+   "label-indice-6": {
+    "de": "MAX START 1 PHASE WARM",
+    "en": "MAX START 1 PHASE WARM MODE",
+    "it": "MAX FASE START 1 CALDO"
+   },
+   "label-indice-7": {
+    "de": "MAX START 2 PHASE WARM",
+    "en": "MAX START 2 PHASE WARM MODE",
+    "it": "MAX FASE START 2 CALDO"
+   },
+   "label-indice-8": {
+    "de": "STABILISIERUNGSPHASE",
+    "en": "STABILIZATION PHASE",
+    "it": "FASE STABILIZZAZIONE"
+   },
+   "label-indice-9": {
+    "de": "ABSCHALTUNGSPHASE",
+    "en": "SWITCH OFF PHASE",
+    "it": "FASE SPEGNIMENTO"
+   }
+  },
+  "sub-parametri-ventilatore-fumi": {
+   "label-indice-0": {
+    "de": "CLEAN PHASE IM KALTEN Z.",
+    "en": "CLEAN PHASE COLD MODE",
+    "it": "FASE CLEAN A FREDDO"
+   },
+   "label-indice-1": {
+    "de": "CLEAN PHASE IM WARMEN Z.",
+    "en": "CLEAN PHASE WARM MODE",
+    "it": "FASE CLEAN A CALDO"
+   },
+   "label-indice-10": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-11": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   },
+   "label-indice-12": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-13": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-14": {
+    "de": "ABSCHALTUNGSPHASE",
+    "en": "STEP OFF",
+    "it": "FASE SPEGNIMENTO"
+   },
+   "label-indice-15": {
+    "de": "ABKÜHLUNGSPHASE",
+    "en": "COOLING PHASE",
+    "it": "FASE RAFFREDDAMENTO"
+   },
+   "label-indice-16": {
+    "de": "REINIGUNG LOW",
+    "en": "CLEANING LOW",
+    "it": "PULIZIA LOW"
+   },
+   "label-indice-17": {
+    "de": "REINIGUNG HIGH",
+    "en": "CLEANING HIGH",
+    "it": "PULIZIA HIGH"
+   },
+   "label-indice-2": {
+    "de": "LOAD PHASE IM KALTEN Z.",
+    "en": "LOAD PHASE COLD MODE",
+    "it": "FASE LOAD A FREDDO"
+   },
+   "label-indice-20": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   },
+   "label-indice-21": {
+    "de": "LEISTUNG 2",
+    "en": "POWER 2",
+    "it": "POTENZA 2"
+   },
+   "label-indice-22": {
+    "de": "LEISTUNG 3",
+    "en": "POWER 3",
+    "it": "POTENZA 3"
+   },
+   "label-indice-23": {
+    "de": "LEISTUNG 4",
+    "en": "POWER 4",
+    "it": "POTENZA 4"
+   },
+   "label-indice-24": {
+    "de": "LEISTUNG 5",
+    "en": "POWER 5",
+    "it": "POTENZA 5"
+   },
+   "label-indice-25": {
+    "de": "REINIGUNG LOW",
+    "en": "CLEANING LOW",
+    "it": "PULIZIA LOW"
+   },
+   "label-indice-26": {
+    "de": "REINIGUNG HIGH",
+    "en": "CLEANING HIGH",
+    "it": "PULIZIA HIGH"
+   },
+   "label-indice-27": {
+    "de": "SCHWELLE RPM MEC. REIN.",
+    "en": "MECH.CLEAN. RPM THRESHOLD",
+    "it": "SOGLIA RPM PUL. MEC."
+   },
+   "label-indice-3": {
+    "de": "LOAD PHASE IM WARMEN Z.",
+    "en": "LOAD PHASE WARM MODE",
+    "it": "FASE LOAD A CALDO"
+   },
+   "label-indice-4": {
+    "de": "START 1 PHASE IM KALTEN Z.",
+    "en": "START 1 PHASE COLD MODE",
+    "it": "FASE START 1 A FREDDO"
+   },
+   "label-indice-5": {
+    "de": "START 2 PHASE IM KALTEN Z.",
+    "en": "START 2 PHASE COLD MODE",
+    "it": "FASE START 2 A FREDDO"
+   },
+   "label-indice-6": {
+    "de": "START 1 PHASE IM WARMEN Z.",
+    "en": "START 1 PHASE WARM MODE",
+    "it": "FASE START 1 A CALDO"
+   },
+   "label-indice-7": {
+    "de": "START 2 PHASE IM WARMEN Z.",
+    "en": "START 2 PHASE WARM MODE",
+    "it": "FASE START 2 A CALDO"
+   },
+   "label-indice-8": {
+    "de": "STABILISIERUNGSPHASE",
+    "en": "STABILIZATION PHASE",
+    "it": "FASE STABILIZZAZIONE"
+   },
+   "label-indice-9": {
+    "de": "LEISTUNG 1",
+    "en": "POWER 1",
+    "it": "POTENZA 1"
+   }
+  },
+  "sub-parametri-ventilatori-ambiente": {
+   "label-indice-2": {
+    "de": "STUFE V0",
+    "en": "LEVEL V0",
+    "it": "LIVELLO V0"
+   },
+   "label-indice-3": {
+    "de": "STUFE V1",
+    "en": "LEVEL V1",
+    "it": "LIVELLO V1"
+   },
+   "label-indice-4": {
+    "de": "STUFE V2",
+    "en": "LEVEL V2",
+    "it": "LIVELLO V2"
+   },
+   "label-indice-5": {
+    "de": "STUFE V3",
+    "en": "LEVEL V3",
+    "it": "LIVELLO V3"
+   },
+   "label-indice-6": {
+    "de": "STUFE V4",
+    "en": "LEVEL V4",
+    "it": "LIVELLO V4"
+   },
+   "label-indice-7": {
+    "de": "STUFE V5",
+    "en": "LEVEL V5",
+    "it": "LIVELLO V5"
+   },
+   "label-indice-8": {
+    "de": "BELUEFTUNG STD%",
+    "en": "VENTILATION STD%",
+    "it": "VENTILAZIONE STD %"
+   },
+   "label-indice-9": {
+    "de": "BELUEFTUNG FEHLERMELDUNGEN%",
+    "en": "ALARMS VENTILATION %",
+    "it": "VENTILAZIONE ALLARMI %"
+   }
+  },
+  "sub-power": {
+   "chrono-attivo": {
+    "de": "ZEITTHERMOSTAT AKTIV DEAKTIVIERT ZÜNDUNG / ABSCHALTUNG",
+    "en": "PROGRAMMABLE THERMOSTAT ON DISABLED IGNITION / SHUTDOWN",
+    "it": "CHRONOTERMOSTATO ATTIVO ACCENSIONE / SPEGNIMENTO DISABILITATO"
+   },
+   "conferma-accensione": {
+    "de": "CONFIRM POWER ON?",
+    "en": "CONFIRM POWER ON?",
+    "it": "PROCEDERE CON L'ACCENSIONE?"
+   },
+   "conferma-accensione-no-pellet": {
+    "de": "PELLETS FAST AUFGEBRAUCHT, MIT DEM EINSCHALTEN FORTFAHREN?",
+    "en": "PELLETS RUNNING OUT, PROCEED WITH LIGHTING?",
+    "it": "PELLET IN ESAURIMENTO, PROCEDERE CON L’ACCENSIONE?"
+   },
+   "conferma-spegnimento": {
+    "de": "CONFIRM POWER OFF?",
+    "en": "CONFIRM POWER OFF?",
+    "it": "PROCEDERE CON LO SPEGNIMENTO?"
+   },
+   "stato-accendi": {
+    "de": "STARTEN",
+    "en": "IGNITE",
+    "it": "ACCENDI"
+   },
+   "stato-spegni": {
+    "de": "ABSCHALTEN",
+    "en": "SWITCH OFF",
+    "it": "SPEGNI"
+   },
+   "stato-spegnimento": {
+    "de": "IN ABSCHALTUNG",
+    "en": "SHUT DOWN",
+    "it": "IN SPEGNIMENTO"
+   }
+  },
+  "sub-pulizia-braciere": {
+   "apertura-braciere-testo": {
+    "de": "BRENNSCHALE BEIM ÖFFNEN",
+    "en": "BRAZIER OPENING",
+    "it": "BRACIERE IN APERTURA"
+   },
+   "attiva-pulitore": {
+    "de": "AKTIVIEREN",
+    "en": "ENABLE",
+    "it": "ATTIVA"
+   },
+   "chiusura-braciere-testo": {
+    "de": "BRENNSCHALE BEIM SCHLIESSEN",
+    "en": "BRAZIER CLOSING",
+    "it": "BRACIERE IN CHIUSURA"
+   },
+   "info-pulizia-braciere": {
+    "de": "NUR FÜR \"MATIC\" -PRODUKTE VERFÜGBAR",
+    "en": "AVAILABLE ONLY ON \"MATIC\" PRODUCTS",
+    "it": "DISPONIBILE SOLO SU PRODOTTI \"MATIC\""
+   },
+   "title-pulizia-braciere": {
+    "de": "BRENNSCHALE REINIG.",
+    "en": "BURNER CLEANING",
+    "it": "PULIZIA BRACIERE"
+   }
+  },
+  "sub-reset-fabbrica": {
+   "div-confirm": {
+    "de": "ZURÜCK ZU FACTORY EINSTELLUNGEN?",
+    "en": "RETURN TO FACTORY SETTINGS?",
+    "it": "RITORNARE ALLE IMPOSTAZIONI DI FABBRICA?"
+   }
+  },
+  "sub-ricette": {
+   "label-ricetta-aria": {
+    "de": "LUFT REZEPT.",
+    "en": "AIR RECIPE",
+    "it": "RICETTA ARIA"
+   },
+   "label-ricetta-pellet": {
+    "de": "PELLET REZEPT.",
+    "en": "PELLET RECIPE",
+    "it": "RICETTA PELLET"
+   }
+  },
+  "sub-seleziona-banca-dati": {
+   "banca-dati-error": {
+    "de": "KEINE DATENBANK GEWÄHLT. BITTE EINE AUSWÄHLEN UND DEN NEUSTART DES GERÄTES ABWARTEN.",
+    "en": "NO DATA BASE HAS BEEN SELECTED. PLEASE SELECT ONE AND WAIT FOR THE DEVICE TO RESTART.",
+    "it": "NON È STATA SELEZIONATA ALCUNA BANCA DATI. SI PREGA DI SELEZIONARNE UNA E ATTENDERE IL RIAVVIO DEL DISPOSITIVO."
+   },
+   "label-banca-dati": {
+    "de": "DATENBANK",
+    "en": "DATABASE",
+    "it": "BANCA DATI"
+   }
+  },
+  "sub-sensore-pellet": {
+   "pellet-in-esaurimento": {
+    "de": "PELLETS FAST AUFGEBRAUCHT",
+    "en": "PELLETS RUNNING OUT",
+    "it": "PELLET IN ESAURIMENTO"
+   },
+   "pellet-optional": {
+    "de": "SENSOR PELLET, ALS OPTIONAL VERKAUFT. MIT DEM GEBIETSHÄNDLER DIE VERFÜGBARKEIT ÜBERPRÜFEN.",
+    "en": "PELLET SENSOR SOLD AS OPTIONAL FEATURE. CHECK AVAILABILITY WITH YOUR LOCAL RETAILER.",
+    "it": "SENSORE PELLET VENDUTO COME OPTIONAL. VERIFICARE LA DISPONIBILITA' COL RIVENDITORE DI ZONA."
+   }
+  },
+  "sub-serial-number-mancante": {
+   "legenda": {
+    "de": "DIE PLATINE WURDE ERSETZT UND HAT KEINE SERIEN NR. SERIEN NR. AN DIE PLATINE SENDEN DURCH EINGABE DES UNTERSTEHENDEN FELD ODER AUTOMATISCH DURCH DEN QR-CODE IN IHREM BESITZ.",
+    "en": "THE CARD HAS BEEN REPLACED AND HAS NO SERIAL NUMBER INSIDE.   SEND THE S / N TO THE CARD BY INSERTING IT IN THE TEXT FIELD BELOW OR AUTOMATICALLY WITH THE QR-CODE IN YOUR POSSESSION.",
+    "it": "LA SCHEDA È STATA SOSTITUITA E NON HA NESSUN SERIAL NUMBER AL SUO INTERNO. INVIARE IL S/N ALLA SCHEDA INSERENDOLO NEL CAMPO DI TESTO SOTTOSTANTE OPPURE AUTOMATICAMENTE CON IL QR-CODE IN VOSTRO POSSESSO."
+   },
+   "serial-number-conferma": {
+    "de": "BESTÄTIGEN SIE DIE SERIENNUMMER",
+    "en": "CONFIRM SERIAL NUMBER",
+    "it": "CONFERMARE IL SERIAL NUMBER"
+   },
+   "serial-number-errato": {
+    "de": "SERIENNUMMER NICHT KORREKT",
+    "en": "SERIAL NUMBER NOT CORRECT",
+    "it": "IL SERIALE INSERITO NON E' CORRETTO"
+   },
+   "titolo-sn-mancante": {
+    "de": "SERIEN NR.",
+    "en": "SERIAL NUMBER",
+    "it": "SERIAL NUMBER"
+   }
+  },
+  "sub-sleep": {
+   "label-attiva-button-sleep": {
+    "de": "SLEEP MODE AKTIV.",
+    "en": "ACTIVE SLEEP MODE",
+    "it": "ATTIVA SLEEP MODE"
+   },
+   "label-disattiva-button-sleep": {
+    "de": "SLEEP MODE DEAKTIV.",
+    "en": "DEACTIVATE SLEEP MODE",
+    "it": "DISATTIVA SLEEP MODE"
+   }
+  },
+  "sub-sub-data-ora": {
+   "gg": {
+    "de": "TAG",
+    "en": "DD",
+    "it": "GG"
+   }
+  },
+  "sub-temperature-impianto": {
+   "label-caldaia-off": {
+    "de": "T. MAX. HEIZKESSEL OFF",
+    "en": "BOILER OFF MAX T°",
+    "it": "T° MAX CALDAIA OFF"
+   },
+   "label-caldaia-on": {
+    "de": "T. MIN. HEIZKESSEL ON",
+    "en": "BOILER ON MIN T°",
+    "it": "T° MIN CALDAIA ON"
+   },
+   "label-circolatore-on": {
+    "de": "T. MIN. UMWÄLZPUMPE ON",
+    "en": "CIRCULATOR ON MIN T°",
+    "it": "T° MIN CIRCOLATORE ON"
+   },
+   "label-isteresi-ambiente-ecostop-negativa": {
+    "de": "NEGATIVE HYSTERESE ECOSTOP",
+    "en": "NEGATIVE ECOSTOP HYSTERESIS",
+    "it": "ISTERESI ECOSTOP NEGATIVA"
+   },
+   "label-isteresi-ambiente-ecostop-positiva": {
+    "de": "POSITIVE HYSTERESE ECOSTOP",
+    "en": "POSITIVE ECOSTOP HYSTERESIS",
+    "it": "ISTERESI ECOSTOP POSITIVA"
+   },
+   "label-isteresi-ambiente-negativa": {
+    "de": "NEGATIVE HYSTERESE",
+    "en": "NEGATIVE HYSTERESIS",
+    "it": "ISTERESI NEGATIVA"
+   },
+   "label-isteresi-ambiente-positiva": {
+    "de": "POSITIVE HYSTERESE",
+    "en": "POSITIVE HYSTERESIS",
+    "it": "ISTERESI POSITIVA"
+   },
+   "label-isteresi-boiler-negativa": {
+    "de": "NEGATIVE HYSTERESE",
+    "en": "NEGATIVE HYSTERESIS",
+    "it": "ISTERESI NEGATIVA"
+   },
+   "label-isteresi-boiler-positiva": {
+    "de": "POSITIVE HYSTERESE",
+    "en": "POSITIVE HYSTERESIS",
+    "it": "ISTERESI POSITIVA"
+   },
+   "label-isteresi-caldaia-negativa": {
+    "de": "NEGATIVE HYSTERESE",
+    "en": "NEGATIVE HYSTERESIS",
+    "it": "ISTERESI NEGATIVA"
+   },
+   "label-isteresi-caldaia-positiva": {
+    "de": "POSITIVE HYSTERESE",
+    "en": "POSITIVE HYSTERESIS",
+    "it": "ISTERESI POSITIVA"
+   },
+   "label-isteresi-puffer-negativa": {
+    "de": "NEGATIVE HYSTERESE",
+    "en": "NEGATIVE HYSTERESIS",
+    "it": "ISTERESI NEGATIVA"
+   },
+   "label-isteresi-puffer-positiva": {
+    "de": "POSITIVE HYSTERESE",
+    "en": "POSITIVE HYSTERESIS",
+    "it": "ISTERESI POSITIVA"
+   },
+   "title-isteresi-ambiente": {
+    "de": "T. HYSTERESE RAUM",
+    "en": "ROOM HYSTERESIS T°",
+    "it": "T° ISTERESI AMBIENTE"
+   },
+   "title-isteresi-boiler": {
+    "de": "T. HYSTERE BOILER",
+    "en": "STORAGE HYSTERESIS T°",
+    "it": "T° ISTERESI BOILER"
+   },
+   "title-isteresi-caldaia": {
+    "de": "T. HYSTERESE HEIZKESSEL",
+    "en": "BOILER HYSTERESIS T°",
+    "it": "T° ISTERESI CALDAIA"
+   },
+   "title-isteresi-puffer": {
+    "de": "T. HYSTERESE PUFFER",
+    "en": "PUFFER HYSTERESIS T°",
+    "it": "T° ISTERESI PUFFER"
+   },
+   "title-temperature-impianto": {
+    "de": "T. ANLAGE",
+    "en": "SYSTEM T°",
+    "it": "T° IMPIANTO"
+   }
+  },
+  "sub-uscite-scheda": {
+   "allarme-remoto": {
+    "de": "REMOTE-ALARM",
+    "en": "REMOTE ALARM",
+    "it": "ALLARME REMOTO"
+   },
+   "caldaia-aux": {
+    "de": "HEIZKESSEL AUX",
+    "en": "AUX BOILER",
+    "it": "CALDAIA AUX"
+   },
+   "label-soglia-uscita-in-temp": {
+    "de": "SCHWELE AUSG. IN TEMP. (°C)",
+    "en": "OUTPUT IN TEMP. THRESHOLD (°C)",
+    "it": "SOGLIA USCITA IN TEMP. (°C)"
+   },
+   "pompa-puffer": {
+    "de": "PUMPE PUFFERSPEICHER",
+    "en": "PUFFER PUMP",
+    "it": "POMPA PUFFER"
+   },
+   "title-uscite-scheda": {
+    "de": "AUSGANGE STEUERKARTE",
+    "en": "BOARD OUTPUTS",
+    "it": "USCITE SCHEDA"
+   },
+   "uscita-in-temp": {
+    "de": "AUSG. IN TEMP",
+    "en": "OUTPUT IN TEMP",
+    "it": "USCITA IN TEMP"
+   }
+  }
+ },
+ "selects": {
+  "sub-baud-seriali.select-baud-serial-1": [
+   {
+    "text": "9600",
+    "value": "9600"
+   },
+   {
+    "text": "38400",
+    "value": "38400"
+   },
+   {
+    "text": "57600",
+    "value": "57600"
+   },
+   {
+    "text": "115200",
+    "value": "115200"
+   }
+  ],
+  "sub-baud-seriali.select-baud-serial-2": [
+   {
+    "text": "9600",
+    "value": "9600"
+   },
+   {
+    "text": "38400",
+    "value": "38400"
+   },
+   {
+    "text": "57600",
+    "value": "57600"
+   },
+   {
+    "text": "115200",
+    "value": "115200"
+   }
+  ],
+  "sub-configura-sonda-wifi.intervallo": [
+   {
+    "text": "5",
+    "value": "5"
+   },
+   {
+    "text": "10",
+    "value": "10"
+   },
+   {
+    "text": "15",
+    "value": "15"
+   },
+   {
+    "text": "20",
+    "value": "20"
+   }
+  ],
+  "sub-configura-sonda-wifi.intervallo-estate": [
+   {
+    "text": "45",
+    "value": "45"
+   },
+   {
+    "text": "60",
+    "value": "60"
+   },
+   {
+    "text": "90",
+    "value": "90"
+   },
+   {
+    "text": "120",
+    "value": "120"
+   }
+  ],
+  "sub-configura-sonda-wifi.offset-sonda-wifi": [
+   {
+    "text": "-5°",
+    "value": "105"
+   },
+   {
+    "text": "-4°",
+    "value": "104"
+   },
+   {
+    "text": "-3°",
+    "value": "103"
+   },
+   {
+    "text": "-2°",
+    "value": "102"
+   },
+   {
+    "text": "-1°",
+    "value": "101"
+   },
+   {
+    "text": "0°",
+    "value": "0"
+   },
+   {
+    "text": "1°",
+    "value": "1"
+   },
+   {
+    "text": "2°",
+    "value": "2"
+   },
+   {
+    "text": "3°",
+    "value": "3"
+   },
+   {
+    "text": "4°",
+    "value": "4"
+   },
+   {
+    "text": "5°",
+    "value": "5"
+   }
+  ],
+  "sub-eco-stop.isteresi-discesa": [
+   {
+    "text": "0",
+    "value": "0"
+   },
+   {
+    "text": "1",
+    "value": "1"
+   },
+   {
+    "text": "2",
+    "value": "2"
+   },
+   {
+    "text": "3",
+    "value": "3"
+   },
+   {
+    "text": "4",
+    "value": "4"
+   },
+   {
+    "text": "5",
+    "value": "5"
+   }
+  ],
+  "sub-eco-stop.ritardo-ingresso": [
+   {
+    "text": "1",
+    "value": "60"
+   },
+   {
+    "text": "2",
+    "value": "120"
+   },
+   {
+    "text": "3",
+    "value": "180"
+   },
+   {
+    "text": "4",
+    "value": "240"
+   },
+   {
+    "text": "5",
+    "value": "300"
+   },
+   {
+    "text": "6",
+    "value": "350"
+   },
+   {
+    "text": "7",
+    "value": "420"
+   },
+   {
+    "text": "8",
+    "value": "480"
+   },
+   {
+    "text": "9",
+    "value": "540"
+   },
+   {
+    "text": "10",
+    "value": "600"
+   },
+   {
+    "text": "15",
+    "value": "900"
+   },
+   {
+    "text": "20",
+    "value": "1200"
+   },
+   {
+    "text": "25",
+    "value": "1500"
+   },
+   {
+    "text": "30",
+    "value": "1800"
+   }
+  ],
+  "sub-ricette.ricetta-aria": [
+   {
+    "text": "-2",
+    "value": "0"
+   },
+   {
+    "text": "-1",
+    "value": "1"
+   },
+   {
+    "text": "0",
+    "value": "2"
+   },
+   {
+    "text": "1",
+    "value": "3"
+   },
+   {
+    "text": "2",
+    "value": "4"
+   }
+  ],
+  "sub-ricette.ricetta-pellet": [
+   {
+    "text": "-3",
+    "value": "0"
+   },
+   {
+    "text": "-2",
+    "value": "1"
+   },
+   {
+    "text": "-1",
+    "value": "2"
+   },
+   {
+    "text": "0",
+    "value": "3"
+   },
+   {
+    "text": "1",
+    "value": "4"
+   },
+   {
+    "text": "2",
+    "value": "5"
+   },
+   {
+    "text": "3",
+    "value": "6"
+   }
+  ],
+  "sub-seleziona-banca-dati.select-banca-dati": [
+   {
+    "text": "",
+    "value": "0"
+   }
+  ]
+ }
+}

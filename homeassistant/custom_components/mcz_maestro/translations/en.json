@@ -1,0 +1,140 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "MCZ Maestro",
+        "description": "Pick the ESP running the mcz_maestro bridge (ESPHome action mcz_command, event esphome.mcz_frame).",
+        "data": {
+          "esphome": "ESPHome device",
+          "pin": "Technician PIN"
+        }
+      },
+      "manual": {
+        "title": "MCZ Maestro",
+        "data": {
+          "node": "ESPHome node (e.g. mcz_pelletofen)",
+          "pin": "Technician PIN"
+        }
+      }
+    },
+    "error": {
+      "no_bridge": "The device does not offer the mcz_command action. Extend the ESP config (see README)."
+    },
+    "abort": {
+      "already_configured": "Already configured",
+      "no_esphome": "No ESPHome device found"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "pin": "Technician PIN",
+          "technician_minutes": "Technician mode (minutes)",
+          "panel": "Panel in the sidebar"
+        }
+      }
+    }
+  },
+  "services": {
+    "write_parameter": {
+      "name": "Parameter schreiben",
+      "description": "WriteParametri|<parameter>|<value> to the mainboard. Protected parameters (0, 46, 55) need the technician mode.",
+      "fields": {
+        "parameter": {
+          "name": "Parameter",
+          "description": "Parameter"
+        },
+        "value": {
+          "name": "Value",
+          "description": "Value"
+        }
+      }
+    },
+    "write_database": {
+      "name": "Write database cell",
+      "description": "WriteBancaDati|<cell>|<bytes>|<value>. Only the user cells of the app without technician mode.",
+      "fields": {
+        "cell": {
+          "name": "Cell",
+          "description": "Cell"
+        },
+        "bytes": {
+          "name": "Bytes",
+          "description": "Bytes"
+        },
+        "value": {
+          "name": "Value",
+          "description": "Value"
+        }
+      }
+    },
+    "write_page_field": {
+      "name": "Write technician parameter",
+      "description": "Write one field of a parameter page (technician mode).",
+      "fields": {
+        "page": {
+          "name": "Page",
+          "description": "Page"
+        },
+        "index": {
+          "name": "Index",
+          "description": "Index"
+        },
+        "value": {
+          "name": "Value",
+          "description": "Value"
+        }
+      }
+    },
+    "set_chrono_day": {
+      "name": "Set chrono day",
+      "description": "48 half hours, 0 = off, 1-3 = T1-T3. Day 0 = Sunday.",
+      "fields": {
+        "day": {
+          "name": "Day",
+          "description": "Day"
+        },
+        "slots": {
+          "name": "Slots",
+          "description": "Slots"
+        }
+      }
+    },
+    "refresh": {
+      "name": "Refresh",
+      "description": "Read frames again.",
+      "fields": {
+        "what": {
+          "name": "What",
+          "description": "What"
+        }
+      }
+    },
+    "unlock_technician": {
+      "name": "Unlock technician mode",
+      "description": "Turns on the technician mode for the configured time.",
+      "fields": {
+        "pin": {
+          "name": "PIN",
+          "description": "PIN"
+        }
+      }
+    },
+    "lock_technician": {
+      "name": "Lock technician mode",
+      "description": "Turns off the technician mode.",
+      "fields": {}
+    },
+    "send_command": {
+      "name": "Send raw command",
+      "description": "Send a raw command (technician mode for protected ones) and return the reply.",
+      "fields": {
+        "command": {
+          "name": "Command",
+          "description": "Command"
+        }
+      }
+    }
+  }
+}

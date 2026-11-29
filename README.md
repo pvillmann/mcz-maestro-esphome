@@ -27,6 +27,20 @@ module J5 "WIFI2", ESP-WROOM-02D). Changes compared with upstream:
   publishes *Schnecke Umdrehungen gesamt* (`total_increasing`, every 30 s). See
   [Pellet consumption from the auger](#pellet-consumption-from-the-auger).
 
+- **App parity: the MCZ app in Home Assistant.** The component bridges the full protocol to Home
+  Assistant (`on_frame` trigger, checked `mcz_maestro.send_command` action, `technician_mode`), and
+  [`homeassistant/`](homeassistant/README.md) contains an integration with a panel that rebuilds the
+  MCZ Maestro app: technician menu with 116 parameters, recipes, chrono week painter, brazier
+  cleaning, component test, alarm history, terminal. Protocol reference worked out from the app:
+  [docs/app-protocol.md](docs/app-protocol.md), function by function:
+  [docs/app-parity.md](docs/app-parity.md).
+- **Brazier cleaning** ("MATIC" stoves): button `brazier_cleaning` (parameter 151 = 1) and text
+  sensor `brazier` (field 17: clean, opening, closing, needs cleaning).
+- **System temperatures and hysteresis** of the app ("T. Anlage"), e.g. `puffer_hysteresis_down/up`
+  (cells 298/299), and the tank and sanitary setpoints (parameters 53, 54).
+- **Fix: chrono T1-T3 are whole degrees.** The app sends parameters 1108-1110 unscaled (5-35 °C);
+  the component sent them x 2.
+
 Observations on the hydro board, tested on the stove:
 
 - The `power` switch is rejected by the mainboard in automatic mode, with no error reply: check

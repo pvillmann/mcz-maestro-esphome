@@ -1,0 +1,232 @@
+{
+ "0": {
+  "en": "Off",
+  "fr": "Éteint",
+  "de": "Aus"
+ },
+ "1": {
+  "en": "Checking hot or cold",
+  "fr": "Contrôle chaud/froid",
+  "de": "Zündung: Prüfung"
+ },
+ "2": {
+  "en": "Cleaning, cold",
+  "fr": "Nettoyage à froid",
+  "de": "Zündung: Reinigung"
+ },
+ "3": {
+  "en": "Loading pellets, cold",
+  "fr": "Chargement pellets à froid",
+  "de": "Zündung: Pellets laden"
+ },
+ "4": {
+  "en": "Start 1, cold",
+  "fr": "Démarrage 1 à froid",
+  "de": "Zündung: Start 1"
+ },
+ "5": {
+  "en": "Start 2, cold",
+  "fr": "Démarrage 2 à froid",
+  "de": "Zündung: Start 2"
+ },
+ "6": {
+  "en": "Cleaning, hot",
+  "fr": "Nettoyage à chaud",
+  "de": "Zündung warm: Reinigung"
+ },
+ "7": {
+  "en": "Loading pellets, hot",
+  "fr": "Chargement pellets à chaud",
+  "de": "Zündung warm: Pellets laden"
+ },
+ "8": {
+  "en": "Start 1, hot",
+  "fr": "Démarrage 1 à chaud",
+  "de": "Zündung warm: Start 1"
+ },
+ "9": {
+  "en": "Start 2, hot",
+  "fr": "Démarrage 2 à chaud",
+  "de": "Zündung warm: Start 2"
+ },
+ "10": {
+  "en": "Stabilising",
+  "fr": "Stabilisation",
+  "de": "Stabilisierung"
+ },
+ "11": {
+  "en": "Power 1",
+  "fr": "Puissance 1",
+  "de": "Heizt · Stufe 1"
+ },
+ "12": {
+  "en": "Power 2",
+  "fr": "Puissance 2",
+  "de": "Heizt · Stufe 2"
+ },
+ "13": {
+  "en": "Power 3",
+  "fr": "Puissance 3",
+  "de": "Heizt · Stufe 3"
+ },
+ "14": {
+  "en": "Power 4",
+  "fr": "Puissance 4",
+  "de": "Heizt · Stufe 4"
+ },
+ "15": {
+  "en": "Power 5",
+  "fr": "Puissance 5",
+  "de": "Heizt · Stufe 5"
+ },
+ "30": {
+  "en": "Diagnostics",
+  "fr": "Diagnostic",
+  "de": "Diagnose"
+ },
+ "31": {
+  "en": "On",
+  "fr": "Allumé",
+  "de": "An"
+ },
+ "40": {
+  "en": "Extinguishing",
+  "fr": "Extinction",
+  "de": "Ausbrennen"
+ },
+ "41": {
+  "en": "Cooling",
+  "fr": "Refroidissement",
+  "de": "Abkühlen"
+ },
+ "42": {
+  "en": "Cleaning, low",
+  "fr": "Nettoyage bas",
+  "de": "Heizt · Reinigung schwach"
+ },
+ "43": {
+  "en": "Cleaning, high",
+  "fr": "Nettoyage haut",
+  "de": "Heizt · Reinigung stark"
+ },
+ "44": {
+  "en": "Unlocking auger",
+  "fr": "Déblocage vis",
+  "de": "Förderschnecke lösen"
+ },
+ "45": {
+  "en": "Auto eco",
+  "fr": "Auto éco",
+  "de": "Eco"
+ },
+ "46": {
+  "en": "Standby",
+  "fr": "Veille",
+  "de": "Bereit"
+ },
+ "48": {
+  "en": "Diagnostics",
+  "fr": "Diagnostic",
+  "de": "Diagnose"
+ },
+ "49": {
+  "en": "Loading auger",
+  "fr": "Chargement vis",
+  "de": "Förderschnecke füllen"
+ },
+ "50": {
+  "en": "A01 - Ignition failed",
+  "fr": "A01 - Allumage raté",
+  "de": "A01 - Zündung fehlgeschlagen"
+ },
+ "51": {
+  "en": "A02 - No flame",
+  "fr": "A02 - Pas de flamme",
+  "de": "A02 - Flamme aus"
+ },
+ "52": {
+  "en": "A03 - Tank overheating",
+  "fr": "A03 - Surchauffe réservoir",
+  "de": "A03 - Pelletbehälter zu heiß"
+ },
+ "53": {
+  "en": "A04 - Flue gas too hot",
+  "fr": "A04 - Fumées trop chaudes",
+  "de": "A04 - Abgas zu heiß"
+ },
+ "54": {
+  "en": "A05 - Flue obstructed / wind",
+  "fr": "A05 - Conduit obstrué / vent",
+  "de": "A05 - Abgasrohr verstopft / Wind"
+ },
+ "55": {
+  "en": "A06 - Insufficient draught",
+  "fr": "A06 - Tirage insuffisant",
+  "de": "A06 - Zu wenig Zug"
+ },
+ "56": {
+  "en": "A09 - Flue gas probe",
+  "fr": "A09 - Sonde fumées",
+  "de": "A09 - Abgasfühler defekt"
+ },
+ "57": {
+  "en": "A11 - Gear motor",
+  "fr": "A11 - Motoréducteur",
+  "de": "A11 - Getriebemotor"
+ },
+ "58": {
+  "en": "A13 - Mainboard temperature",
+  "fr": "A13 - Température carte mère",
+  "de": "A13 - Platine zu heiß"
+ },
+ "59": {
+  "en": "A14 - Active fault",
+  "fr": "A14 - Défaut Active",
+  "de": "A14 - Active-Sensor gestört"
+ },
+ "60": {
+  "en": "A18 - Water temperature",
+  "fr": "A18 - Température eau",
+  "de": "A18 - Wasser zu heiß"
+ },
+ "61": {
+  "en": "A19 - Water probe",
+  "fr": "A19 - Sonde eau",
+  "de": "A19 - Wasserfühler defekt"
+ },
+ "62": {
+  "en": "A20 - Auxiliary probe",
+  "fr": "A20 - Sonde auxiliaire",
+  "de": "A20 - Zusatzfühler defekt"
+ },
+ "63": {
+  "en": "A21 - Pressure switch",
+  "fr": "A21 - Pressostat",
+  "de": "A21 - Druckwächter"
+ },
+ "64": {
+  "en": "A22 - Room probe",
+  "fr": "A22 - Sonde ambiante",
+  "de": "A22 - Raumfühler defekt"
+ },
+ "65": {
+  "en": "A23 - Brazier closing",
+  "fr": "A23 - Fermeture brasier",
+  "de": "A23 - Brennschale schließt nicht"
+ },
+ "66": {
+  "en": "A12 - Gear motor controller",
+  "fr": "A12 - Contrôle motoréducteur",
+  "de": "A12 - Getriebemotor-Steuerung"
+ },
+ "67": {
+  "en": "A17 - Auger jammed",
+  "fr": "A17 - Vis sans fin bloquée",
+  "de": "A17 - Förderschnecke blockiert"
+ },
+ "69": {
+  "en": "Waiting for safety alarms",
+  "fr": "Attente alarmes sécurité",
+  "de": "Wartet auf Sicherheitsprüfung"
+ }
+}
