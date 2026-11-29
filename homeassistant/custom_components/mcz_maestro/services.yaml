@@ -1,0 +1,28 @@
+write_parameter:
+  fields:
+    parameter: { required: true, selector: { number: { min: 0, max: 65535, mode: box } } }
+    value: { required: true, selector: { number: { min: -32768, max: 65535, mode: box } } }
+write_database:
+  fields:
+    cell: { required: true, selector: { number: { min: 0, max: 65535, mode: box } } }
+    bytes: { required: true, selector: { select: { options: ["1", "2"] } } }
+    value: { required: true, selector: { number: { min: 0, max: 65535, mode: box } } }
+write_page_field:
+  fields:
+    page: { required: true, selector: { select: { options: ["2", "3", "4", "5", "6", "8"] } } }
+    index: { required: true, selector: { number: { min: 0, max: 40, mode: box } } }
+    value: { required: true, selector: { number: { min: 0, max: 65535, mode: box } } }
+set_chrono_day:
+  fields:
+    day: { required: true, selector: { number: { min: 0, max: 6 } } }
+    slots: { required: true, selector: { object: {} } }
+refresh:
+  fields:
+    what: { required: false, default: all, selector: { select: { options: [all, settings, chrono, alarms, versions, pages, info] } } }
+unlock_technician:
+  fields:
+    pin: { required: true, selector: { text: { type: password } } }
+lock_technician:
+send_command:
+  fields:
+    command: { required: true, example: "C|RecuperoInfo", selector: { text: {} } }

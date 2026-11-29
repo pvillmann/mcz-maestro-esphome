@@ -28,6 +28,18 @@ api:
         command: string
       then:
         - lambda: 'id(stove).send_command(command);'
+    # Bridge for the Home Assistant integration (homeassistant/README.md): checked commands
+    - action: mcz_command
+      variables:
+        command: string
+      then:
+        - mcz_maestro.send_command: !lambda 'return command;'
+    - action: mcz_technician
+      variables:
+        state: bool
+      then:
+        - mcz_maestro.technician_mode: !lambda 'return state;'
+  homeassistant_services: true  # needed by homeassistant.event below
 
 ota:
   - platform: esphome
@@ -57,6 +69,13 @@ mcz_maestro:
   # announce: true          # announce the module to the mainboard at start-up
   # module_version: "1.2.6"
   # write_guard: 20s        # no write to the stove during this delay after boot
+  # technician_timeout: 15min  # technician mode of the bridge turns itself off
+  on_frame:                 # every frame of the mainboard, for the Home Assistant integration
+    - homeassistant.event:
+        event: esphome.mcz_frame
+        data:
+          frame: !lambda 'return frame;'
+          command: !lambda 'return command;'
   time_id: ha_time          # needed by the set_time button
   virtual_probe:            # optional: replaces the remote WiFi room probe
     temperature_sensor: room_temperature
@@ -216,6 +235,8 @@ text_sensor:
       name: "Mainboard firmware"
     valve_3way:
       name: "3-way valve"
+    brazier:
+      name: "Brazier"
     pellet_level:
       name: "Pellet level"
     # Alarm history
@@ -258,6 +279,8 @@ switch:
       name: "Sounds"
     virtual_probe:
       name: "Virtual probe"
+    technician_mode:
+      name: "Technician mode"
     # Untested
     pellet_sensor:
       name: "Pellet sensor"
@@ -329,6 +352,35 @@ number:
       name: "Eco stop delay"
     eco_stop_hysteresis:
       name: "Eco stop hysteresis"
+    eco_stop_hysteresis_up:
+      name: "Eco stop hysteresis up"
+    # System temperatures and hysteresis (hydro), as in the app
+    boiler_off_temperature:
+      name: "Boiler off at"
+    boiler_on_temperature:
+      name: "Boiler on at"
+    pump_on_temperature:
+      name: "Pump on at"
+    room_hysteresis_down:
+      name: "Room hysteresis down"
+    room_hysteresis_up:
+      name: "Room hysteresis up"
+    boiler_hysteresis_down:
+      name: "Boiler hysteresis down"
+    boiler_hysteresis_up:
+      name: "Boiler hysteresis up"
+    puffer_hysteresis_down:
+      name: "Puffer hysteresis down"
+    puffer_hysteresis_up:
+      name: "Puffer hysteresis up"
+    tank_hysteresis_down:
+      name: "Tank hysteresis down"
+    tank_hysteresis_up:
+      name: "Tank hysteresis up"
+    boiler_tank_setpoint:
+      name: "Tank setpoint"
+    sanitary_setpoint:
+      name: "Sanitary water setpoint"
 
 button:
   - platform: mcz_maestro
@@ -345,3 +397,6 @@ button:
       name: "Reset Active"
     load_auger:
       name: "Load auger"
+    # "MATIC" stoves with a motorised brazier
+    brazier_cleaning:
+      name: "Brazier cleaning"

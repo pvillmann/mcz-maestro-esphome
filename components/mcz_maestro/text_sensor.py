@@ -47,6 +47,11 @@ TEXT_SENSORS = {
         MczTextKind.TEXT_PELLET,
         text_sensor.text_sensor_schema(icon="mdi:grain"),
     ),
+    # Self-cleaning brazier ("MATIC" stoves): clean, opening, closing, needs cleaning
+    "brazier": (
+        MczTextKind.TEXT_BRAZIER,
+        text_sensor.text_sensor_schema(icon="mdi:fire-circle"),
+    ),
 }
 
 

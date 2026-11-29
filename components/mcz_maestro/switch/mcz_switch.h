@@ -9,6 +9,7 @@ enum MczSwitchKind : uint8_t {
   SWITCH_PARAM = 0,      // 0/1 parameter, state read from a field (non-zero = on)
   SWITCH_POWER,          // stove on/off: parameter 34, 1 = on, 40 = off
   SWITCH_VIRTUAL_PROBE,  // enables the virtual WiFi probe, sends nothing by itself
+  SWITCH_TECHNICIAN,     // technician mode of the bridge, turns itself off after a timeout
 };
 
 class MczSwitch : public switch_::Switch, public MczListener, public Parented<MczMaestro> {

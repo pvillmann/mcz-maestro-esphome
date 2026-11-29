@@ -114,6 +114,7 @@ enum MczTextKind : uint8_t {
   TEXT_FIRMWARE,
   TEXT_VALVE,
   TEXT_PELLET,
+  TEXT_BRAZIER,
   // Texts below come from the auxiliary frames
   TEXT_BOOTLOADER,
   TEXT_WIFI_DIRECT,
@@ -192,6 +193,25 @@ class MczMaestro : public PollingComponent, public uart::UARTDevice {
   // --- Actions, usable from lambdas ---
   /// Queue a raw command, without the final '^'. Returns false if the queue is full.
   bool send_command(const std::string &command);
+  /// Queue a command coming from outside (Home Assistant). Unlike send_command() it is
+  /// checked: one frame only, printable, and the commands that can damage the stove or
+  /// cut the link (database writes, component test, factory reset, baud rate, boot mode)
+  /// are refused unless the technician mode is on. Returns false if refused or not queued.
+  bool send_bridge_command(const std::string &command);
+  /// Technician mode: allows the protected commands on the bridge for a limited time.
+  void set_technician_mode(bool on);
+  bool get_technician_mode() const { return this->technician_mode_; }
+  void set_technician_timeout(uint32_t ms) { this->technician_timeout_ms_ = ms; }
+  void add_on_technician_mode_callback(std::function<void(bool)> &&callback) {
+    this->technician_callback_.add(std::move(callback));
+  }
+  /// Every frame received from the mainboard, with the command it answers (empty if
+  /// unknown). The access point password of the version frame is masked.
+  void add_on_frame_callback(std::function<void(const std::string &, const std::string &)> &&callback) {
+    this->frame_callback_.add(std::move(callback));
+  }
+  /// True if the command needs the technician mode on the bridge.
+  static bool is_protected_command(const std::string &command);
   /// Queue C|WriteParametri|<param>|<value>. A refresh follows unless the mainboard
   /// answers the write with the information frame itself. Returns false if the
   /// write was not queued (start-up guard or queue full).
@@ -232,6 +252,7 @@ class MczMaestro : public PollingComponent, public uart::UARTDevice {
 
  protected:
   void handle_frame_();
+  void publish_frame_();
   void handle_info_();
   void handle_aux_(MczAuxKind kind);
   void handle_versions_();
@@ -243,6 +264,12 @@ class MczMaestro : public PollingComponent, public uart::UARTDevice {
 
   std::string rx_;
   std::vector<std::string> tx_queue_;
+  std::string last_command_;
+  CallbackManager<void(const std::string &, const std::string &)> frame_callback_;
+  CallbackManager<void(bool)> technician_callback_;
+  bool technician_mode_{false};
+  uint32_t technician_since_{0};
+  uint32_t technician_timeout_ms_{15 * 60 * 1000};
   bool busy_{false};
   bool last_was_probe_{false};
   bool last_was_announce_{false};

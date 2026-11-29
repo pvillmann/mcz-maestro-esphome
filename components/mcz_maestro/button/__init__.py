@@ -56,6 +56,17 @@ BUTTONS = {
         255,
         button.button_schema(MczButton, entity_category=ENTITY_CATEGORY_CONFIG),
     ),
+    # Clean the brazier ("MATIC" stoves with a motorised brazier): parameter 151 = 1.
+    # Same command as "Brazier cleaning > Enable" in the MCZ app. The brazier text sensor
+    # shows "opening" (101) and "closing" (100) while it runs.
+    "brazier_cleaning": (
+        WRITE,
+        151,
+        1,
+        button.button_schema(
+            MczButton, icon="mdi:fire-circle", entity_category=ENTITY_CATEGORY_CONFIG
+        ),
+    ),
     # Load the auger: parameter 34 = 49. Feeds pellets into the brazier.
     # Untested; only use it with the stove off and cold.
     "load_auger": (
