@@ -6,12 +6,21 @@ void MczSwitch::on_hub_setup() {
   // Nothing is ever written to the stove at start-up: the state comes from the stove.
   if (this->kind_ == SWITCH_VIRTUAL_PROBE)
     this->publish_state(this->parent_->get_probe_enabled());
+  if (this->kind_ == SWITCH_TECHNICIAN) {
+    // Always off after a reboot, follows the timeout of the hub
+    this->publish_state(false);
+    this->parent_->add_on_technician_mode_callback([this](bool on) { this->publish_state(on); });
+  }
 }
 
 void MczSwitch::write_state(bool state) {
   switch (this->kind_) {
     case SWITCH_VIRTUAL_PROBE:
       this->parent_->set_probe_enabled(state);
+      this->publish_state(state);
+      break;
+    case SWITCH_TECHNICIAN:
+      this->parent_->set_technician_mode(state);
       this->publish_state(state);
       break;
     case SWITCH_POWER:
@@ -27,6 +36,7 @@ void MczSwitch::write_state(bool state) {
 void MczSwitch::on_info(const MczInfo &info) {
   switch (this->kind_) {
     case SWITCH_VIRTUAL_PROBE:
+    case SWITCH_TECHNICIAN:
       break;
     case SWITCH_POWER:
       if (info.has(FIELD_STATE))

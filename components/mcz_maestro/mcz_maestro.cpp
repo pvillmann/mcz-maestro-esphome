@@ -323,6 +323,10 @@ void MczMaestro::loop() {
 
   const uint32_t now = millis();
 
+  if (this->technician_mode_ && this->technician_timeout_ms_ > 0 &&
+      now - this->technician_since_ > this->technician_timeout_ms_)
+    this->set_technician_mode(false);
+
   // No reply: release the link
   if (this->busy_ && now - this->busy_since_ > REPLY_TIMEOUT_MS) {
     if (this->last_was_announce_) {
@@ -369,6 +373,7 @@ void MczMaestro::loop() {
 void MczMaestro::send_next_() {
   std::string cmd = std::move(this->tx_queue_.front());
   this->tx_queue_.erase(this->tx_queue_.begin());
+  this->last_command_ = cmd;
   ESP_LOGD(TAG, "TX: %s", cmd.c_str());
   this->last_was_probe_ = cmd.rfind(PROBE_COMMAND, 0) == 0;
   this->last_probe_index_ = -1;
@@ -391,6 +396,84 @@ void MczMaestro::send_next_() {
   this->busy_since_ = millis();
 }
 
+bool MczMaestro::is_protected_command(const std::string &command) {
+  // Commands that change the mainboard's database, drive the components directly,
+  // reset the stove to its factory settings or can cut the serial link
+  static const char *const PROTECTED[] = {
+      "C|WriteBancaDati|",   "C|Diagnostica|",      "C|CambioBaudSerial|", "C|WriteCollaudo|",
+      "C|WriteParametri|0|", "C|WriteParametri|46|", "C|WriteParametri|55|",
+  };
+  for (const char *prefix : PROTECTED) {
+    if (command.rfind(prefix, 0) == 0)
+      return true;
+  }
+  return false;
+}
+
+bool MczMaestro::send_bridge_command(const std::string &command) {
+  if (command.size() < 3 || command.size() > 200 || command.rfind("C|", 0) != 0) {
+    ESP_LOGW(TAG, "Bridge: command refused (format): %s", command.c_str());
+    return false;
+  }
+  for (char c : command) {
+    // One frame only: the terminator and control characters would start another one
+    if (c < 0x20 || c > 0x7E || c == '^') {
+      ESP_LOGW(TAG, "Bridge: command refused (character 0x%02X)", (unsigned) (uint8_t) c);
+      return false;
+    }
+  }
+  const bool write = command.rfind("C|Write", 0) == 0 || command.rfind("C|Scrivi", 0) == 0 ||
+                     command.rfind("C|Salva", 0) == 0 || command.rfind("C|Diagnostica", 0) == 0 ||
+                     command.rfind("C|Cambio", 0) == 0;
+  if (write && millis() < this->write_guard_ms_) {
+    ESP_LOGW(TAG, "Bridge: %s ignored (start-up guard)", command.c_str());
+    return false;
+  }
+  if (is_protected_command(command) && !this->technician_mode_) {
+    ESP_LOGW(TAG, "Bridge: %s refused, technician mode is off", command.c_str());
+    return false;
+  }
+  if (!this->send_command(command))
+    return false;
+  // A write is answered with the information frame. One refresh follows the burst.
+  if (command.rfind("C|WriteParametri", 0) == 0)
+    this->refresh_pending_ = true;
+  return true;
+}
+
+void MczMaestro::set_technician_mode(bool on) {
+  if (on)
+    this->technician_since_ = millis();
+  if (on == this->technician_mode_)
+    return;
+  this->technician_mode_ = on;
+  ESP_LOGI(TAG, "Technician mode %s", on ? "on" : "off");
+  this->technician_callback_.call(on);
+}
+
+void MczMaestro::publish_frame_() {
+  if (!this->frame_callback_.size())
+    return;
+  if (this->rx_.rfind("0E|", 0) == 0) {
+    // Version frame: field 5 is the password of the stove's access point
+    std::string masked;
+    size_t field = 0, start = 0;
+    while (start <= this->rx_.size()) {
+      size_t end = this->rx_.find('|', start);
+      if (end == std::string::npos)
+        end = this->rx_.size();
+      if (field > 0)
+        masked.push_back('|');
+      masked.append(field == 6 ? "*" : this->rx_.substr(start, end - start));
+      field++;
+      start = end + 1;
+    }
+    this->frame_callback_.call(masked, this->last_command_);
+    return;
+  }
+  this->frame_callback_.call(this->rx_, this->last_command_);
+}
+
 void MczMaestro::handle_frame_() {
   this->busy_ = false;
   this->last_reply_ = millis();
@@ -407,6 +490,7 @@ void MczMaestro::handle_frame_() {
   } else {
     ESP_LOGD(TAG, "RX: %s", this->rx_.c_str());
   }
+  this->publish_frame_();
 
   if (this->last_was_probe_) {
     // Reply to the WiFi probe frame: 2 hex digits = minutes before the next transmission
@@ -843,6 +927,27 @@ void MczMaestro::publish_texts_(const MczInfo &info) {
         break;
     }
     this->text_sensors_[TEXT_PELLET]->publish_state(text);
+  }
+
+  // Field 17: brazier (self-cleaning "MATIC" brazier). 0 = clean, 100 = closing,
+  // 101 = opening while the cleaning runs, any other value = needs cleaning
+  if (info.has(17) && changed(TEXT_BRAZIER, (int32_t) info.get(17))) {
+    const char *text;
+    switch (info.get(17)) {
+      case 0:
+        text = MCZ_T("Clean", "Propre", "Sauber");
+        break;
+      case 100:
+        text = MCZ_T("Closing", "Fermeture", "Schließt");
+        break;
+      case 101:
+        text = MCZ_T("Opening", "Ouverture", "Öffnet");
+        break;
+      default:
+        text = MCZ_T("Needs cleaning", "À nettoyer", "Reinigen");
+        break;
+    }
+    this->text_sensors_[TEXT_BRAZIER]->publish_state(text);
   }
 }
 #endif

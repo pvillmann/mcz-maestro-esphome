@@ -24,6 +24,15 @@ def _schema(icon=None, config=False):
 
 # key: (kind, write parameter, field read back, schema)
 SWITCHES = {
+    # Technician mode of the Home Assistant bridge: while it is on, the bridge also passes
+    # the protected commands (database writes, component test, factory reset, baud rate).
+    # Off after a reboot and after technician_timeout (hub option).
+    "technician_mode": (
+        MczSwitchKind.SWITCH_TECHNICIAN,
+        0,
+        NO_FIELD,
+        switch.switch_schema(MczSwitch, icon="mdi:account-hard-hat", entity_category=ENTITY_CATEGORY_CONFIG),
+    ),
     # Stove on/off: parameter 34 (1 = on, 40 = off), state from the stove state
     "power": (MczSwitchKind.SWITCH_POWER, 34, 1, _schema(icon="mdi:power")),
     "eco_mode": (PARAM, 41, 23, _schema(config=True)),

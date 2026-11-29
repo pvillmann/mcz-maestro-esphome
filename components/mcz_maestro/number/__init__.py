@@ -67,10 +67,17 @@ NUMBERS = {
     # Puffer (buffer tank) setpoint (hydro stoves): parameter 52 = temperature x 2,
     # read back from field 56 (e.g. 136 = 68 °C). Verified on an M°HYDRO 1.44 board.
     "puffer_setpoint": (HALF, 52, 56, 40, 80, 1, _temperature()),
-    # Chronothermostat temperatures: not part of the information frame, no read-back
-    "chrono_t1": (HALF, 1108, NO_FIELD, 5, 35, 0.5, _temperature(config=True)),
-    "chrono_t2": (HALF, 1109, NO_FIELD, 5, 35, 0.5, _temperature(config=True)),
-    "chrono_t3": (HALF, 1110, NO_FIELD, 5, 35, 0.5, _temperature(config=True)),
+    # Chronothermostat temperatures T1 < T2 < T3: not part of the information frame, no
+    # read-back. Whole degrees, not x 2: the MCZ app sends parameter 1108-1110 with the
+    # temperature as is (5-33, 6-34, 7-35) and reads them back in degrees from the
+    # chrono frame (type 04).
+    "chrono_t1": (RAW, 1108, NO_FIELD, 5, 33, 1, _temperature(config=True)),
+    "chrono_t2": (RAW, 1109, NO_FIELD, 6, 34, 1, _temperature(config=True)),
+    "chrono_t3": (RAW, 1110, NO_FIELD, 7, 35, 1, _temperature(config=True)),
+    # Hydro: domestic hot water tank (boiler) and sanitary water setpoints, parameter x 2,
+    # read back from fields 57 and 58 (from the MCZ app; not tested on a stove yet)
+    "boiler_tank_setpoint": (HALF_OPT, 53, 57, 20, 80, 1, _temperature()),
+    "sanitary_setpoint": (HALF_OPT, 54, 58, 20, 80, 1, _temperature()),
     # Integer parameters whose values are not documented: sent as is. Untested.
     "profile": (RAW, 149, 18, 0, 255, 1, _raw()),
     "temperature_unit": (RAW, 49, 48, 0, 255, 1, _raw()),
@@ -114,6 +121,224 @@ AUX_NUMBERS = {
             number.number_schema(
                 MczNumber,
                 icon="mdi:thermometer-chevron-down",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    # System temperatures ("T. Anlage" in the MCZ app), read from the extra frame and
+    # written to the database with WriteBancaDati|cell|1|value. Hydro stoves.
+    "boiler_off_temperature": (
+        RAW,
+        AUX_EXTRA,
+        9,
+        515,
+        1,
+        45,
+        86,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-off",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "boiler_on_temperature": (
+        RAW,
+        AUX_EXTRA,
+        10,
+        516,
+        1,
+        45,
+        81,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "pump_on_temperature": (
+        RAW,
+        AUX_EXTRA,
+        11,
+        517,
+        1,
+        45,
+        75,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:pump",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "room_hysteresis_down": (
+        RAW,
+        AUX_EXTRA,
+        12,
+        288,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-down",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "room_hysteresis_up": (
+        RAW,
+        AUX_EXTRA,
+        13,
+        289,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-up",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "eco_stop_hysteresis_up": (
+        RAW,
+        AUX_EXTRA,
+        5,
+        295,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-up",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "boiler_hysteresis_down": (
+        RAW,
+        AUX_EXTRA,
+        14,
+        296,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-down",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "boiler_hysteresis_up": (
+        RAW,
+        AUX_EXTRA,
+        15,
+        297,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-up",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "puffer_hysteresis_down": (
+        RAW,
+        AUX_EXTRA,
+        16,
+        298,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-down",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "puffer_hysteresis_up": (
+        RAW,
+        AUX_EXTRA,
+        17,
+        299,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-up",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "tank_hysteresis_down": (
+        RAW,
+        AUX_EXTRA,
+        18,
+        300,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-down",
+                unit_of_measurement=UNIT_CELSIUS,
+                entity_category=ENTITY_CATEGORY_CONFIG,
+            )
+        ),
+    ),
+    "tank_hysteresis_up": (
+        RAW,
+        AUX_EXTRA,
+        19,
+        301,
+        1,
+        0,
+        20,
+        1,
+        _box(
+            number.number_schema(
+                MczNumber,
+                icon="mdi:thermometer-chevron-up",
                 unit_of_measurement=UNIT_CELSIUS,
                 entity_category=ENTITY_CATEGORY_CONFIG,
             )

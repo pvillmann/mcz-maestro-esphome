@@ -7,10 +7,11 @@ the same protocol as the original firmware:
 The table of fields and parameters comes from the Chibald/maestrogateway project.
 """
 
+from esphome import automation
 import esphome.codegen as cg
 from esphome.components import sensor, time, uart
 import esphome.config_validation as cv
-from esphome.const import CONF_ID, CONF_TIME_ID, CONF_VERSION
+from esphome.const import CONF_ID, CONF_STATE, CONF_TIME_ID, CONF_TRIGGER_ID, CONF_VERSION
 
 CODEOWNERS = ["@lexyan"]
 DEPENDENCIES = ["uart"]
@@ -24,6 +25,10 @@ CONF_VIRTUAL_PROBE = "virtual_probe"
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
 CONF_PROBE = "probe"
 CONF_REQUIRE_API = "require_api"
+CONF_ON_FRAME = "on_frame"
+CONF_TECHNICIAN_TIMEOUT = "technician_timeout"
+CONF_COMMAND = "command"
+CONF_CHECKED = "checked"
 
 mcz_maestro_ns = cg.esphome_ns.namespace("mcz_maestro")
 # Frames read in addition to the information frame (see MczAuxKind in mcz_maestro.h)
@@ -36,6 +41,11 @@ AUX_ALARMS = MczAuxKind.AUX_ALARMS
 MczMaestro = mcz_maestro_ns.class_(
     "MczMaestro", cg.PollingComponent, uart.UARTDevice
 )
+MczFrameTrigger = mcz_maestro_ns.class_(
+    "MczFrameTrigger", automation.Trigger.template(cg.std_string, cg.std_string)
+)
+MczSendCommandAction = mcz_maestro_ns.class_("MczSendCommandAction", automation.Action)
+MczTechnicianModeAction = mcz_maestro_ns.class_("MczTechnicianModeAction", automation.Action)
 
 def _no_separator(value):
     """Version strings end up in a frame whose fields are separated by '|'."""
@@ -79,6 +89,15 @@ CONFIG_SCHEMA = (
             cv.Optional(CONF_LANGUAGE, default="en"): cv.one_of("en", "fr", "de", lower=True),
             # Time source used by the "set_time" button and by sync_time()
             cv.Optional(CONF_TIME_ID): cv.use_id(time.RealTimeClock),
+            # Technician mode of the bridge turns itself off after this time (0 = never)
+            cv.Optional(
+                CONF_TECHNICIAN_TIMEOUT, default="15min"
+            ): cv.positive_time_period_milliseconds,
+            # Every frame from the mainboard: variables frame and command (the request
+            # it answers). Used to bridge the full protocol to Home Assistant.
+            cv.Optional(CONF_ON_FRAME): automation.validate_automation(
+                {cv.GenerateID(CONF_TRIGGER_ID): cv.declare_id(MczFrameTrigger)}
+            ),
             # One probe, or a list of up to three (one per probe number)
             cv.Optional(CONF_VIRTUAL_PROBE): cv.All(
                 cv.ensure_list(VIRTUAL_PROBE_SCHEMA),
@@ -109,6 +128,12 @@ async def to_code(config):
     cg.add(var.set_announce(config[CONF_ANNOUNCE]))
     cg.add(var.set_module_version(config[CONF_MODULE_VERSION]))
     cg.add(var.set_write_guard(config[CONF_WRITE_GUARD]))
+    cg.add(var.set_technician_timeout(config[CONF_TECHNICIAN_TIMEOUT]))
+    for conf in config.get(CONF_ON_FRAME, []):
+        trigger = cg.new_Pvariable(conf[CONF_TRIGGER_ID], var)
+        await automation.build_automation(
+            trigger, [(cg.std_string, "frame"), (cg.std_string, "command")], conf
+        )
     if config[CONF_LANGUAGE] == "fr":
         cg.add_define("MCZ_MAESTRO_LANG_FR")
     elif config[CONF_LANGUAGE] == "de":
@@ -128,3 +153,47 @@ async def to_code(config):
                 probe[CONF_REQUIRE_API],
             )
         )
+
+
+@automation.register_action(
+    "mcz_maestro.send_command",
+    MczSendCommandAction,
+    cv.maybe_simple_value(
+        {
+            cv.GenerateID(): cv.use_id(MczMaestro),
+            cv.Required(CONF_COMMAND): cv.templatable(cv.string),
+            # Checked like the Home Assistant bridge: protected commands need the
+            # technician mode. checked: false sends the command as is.
+            cv.Optional(CONF_CHECKED, default=True): cv.boolean,
+        },
+        key=CONF_COMMAND,
+    ),
+    synchronous=True,
+)
+async def send_command_to_code(config, action_id, template_arg, args):
+    var = cg.new_Pvariable(action_id, template_arg)
+    await cg.register_parented(var, config[CONF_ID])
+    templ = await cg.templatable(config[CONF_COMMAND], args, cg.std_string)
+    cg.add(var.set_command(templ))
+    cg.add(var.set_checked(config[CONF_CHECKED]))
+    return var
+
+
+@automation.register_action(
+    "mcz_maestro.technician_mode",
+    MczTechnicianModeAction,
+    cv.maybe_simple_value(
+        {
+            cv.GenerateID(): cv.use_id(MczMaestro),
+            cv.Required(CONF_STATE): cv.templatable(cv.boolean),
+        },
+        key=CONF_STATE,
+    ),
+    synchronous=True,
+)
+async def technician_mode_to_code(config, action_id, template_arg, args):
+    var = cg.new_Pvariable(action_id, template_arg)
+    await cg.register_parented(var, config[CONF_ID])
+    templ = await cg.templatable(config[CONF_STATE], args, bool)
+    cg.add(var.set_state(templ))
+    return var
